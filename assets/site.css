@@ -112,7 +112,8 @@ footer .cp{margin-left:auto;color:var(--sub)}
 .txt table{border-collapse:collapse;width:100%;margin:16px 0;font-size:16px}.txt th,.txt td{text-align:left;border-bottom:1px solid var(--line);padding:12px 14px 12px 0;vertical-align:top}.txt thead th{color:var(--sub);font-weight:600;font-size:15px}
 .box{background:var(--soft);border-radius:var(--r);padding:20px 24px;margin:20px 0}
 
-.more{margin-top:28px}
+.more{margin-top:28px;display:flex;flex-wrap:wrap;gap:12px}
+.hd{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px}.hd .btn{flex:none}
 .hero.sub h1{font-size:clamp(36px,5.6vw,60px)}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .flow{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:40px}
