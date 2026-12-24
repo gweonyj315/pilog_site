@@ -75,6 +75,18 @@ const slot = (w, d) => w + '-' + d;
 const todos = [{ t: '운영체제 5장 복습', d: 0 }, { t: '확률과 통계 연습문제', d: 0 }, { t: '교재 반납', d: 1 }];
 let memo = '전공 평점 4.0 넘기기\n장학금 신청 11월 27일까지';
 
+/* 예시 강의계획서: 목표, 평가 비율, 15주 계획. 시험은 8주차와 16주차 수업 날이에요 */
+const SYL = {
+  os: ['프로세스와 스레드, 스케줄링, 동기화, 메모리 관리의 원리를 이해한다.', [['중간고사', 35], ['기말고사', 35], ['과제', 20], ['출석', 10]], '운영체제 소개, 컴퓨터 구조 복습, 커널과 시스템 호출, 프로세스, 프로세스 통신, 스레드, 스레드 활용, 중간고사, CPU 스케줄링, 라운드 로빈, 동기화, 교착 상태, 메모리 관리, 가상 메모리, 정리'],
+  en: ['일상과 토론에서 자기 생각을 영어로 말한다.', [['중간 발표', 30], ['기말 발표', 30], ['과제', 20], ['출석', 20]], '자기소개, 취미 말하기, 길 묻기, 주문하기, 약속 잡기, 전화 영어, 복습, 중간 발표, 의견 말하기, 토론 표현, 찬반 토론, 뉴스 요약, 발표 구성, 발표 연습, 정리'],
+  di: ['컴퓨터 과학에 쓰는 논리, 집합, 관계, 그래프를 배운다.', [['중간고사', 40], ['기말고사', 40], ['과제', 10], ['출석', 10]], '명제, 술어와 한정사, 집합, 함수, 수열, 귀납법, 재귀, 중간고사, 관계, 동치 관계, 그래프 기초, 경로와 연결, 트리, 그래프 색칠, 정리'],
+  ds: ['자료구조의 원리를 배우고 직접 구현한다.', [['중간고사', 30], ['기말고사', 30], ['실습 과제', 30], ['출석', 10]], '배열, 연결 리스트, 스택, 큐, 재귀, 정렬, 복습, 중간고사, 트리, 이진 탐색 트리, 균형 트리, 힙, 해시, 그래프, 정리'],
+  et: ['주요 윤리 이론을 배우고 현대 사회의 문제에 적용한다.', [['중간고사', 30], ['기말고사', 30], ['토론', 20], ['출석', 20]], '윤리란 무엇인가, 공리주의, 의무론, 덕 윤리, 정의, 자유, 복습, 중간고사, 환경 윤리, 정보 윤리, 생명 윤리, 직업 윤리, 인공지능과 윤리, 토론 발표, 정리'],
+  pr: ['확률의 개념과 통계적 추론의 기초를 익힌다.', [['중간고사', 40], ['기말고사', 40], ['과제', 10], ['출석', 10]], '표본공간, 확률의 성질, 조건부 확률, 독립, 확률변수, 기댓값, 분산, 중간고사, 이항분포, 정규분포, 표본분포, 추정, 가설검정, 회귀, 정리']
+};
+const examsOf = c => { const [, g] = SYL[c.id], a = c.slots[c.slots.length - 1][0], b = c.slots[0][0]; return [[g[0][0], dayOf(8, a)], [g[1][0], dayOf(16, b)]]; };
+const mdw = d => md(d) + '(' + DN[(d.getDay() + 6) % 7] + ')';
+
 /* ---------- 계산 ---------- */
 const sessions = c => {
   const out = [];
@@ -90,7 +102,7 @@ const fmt = v => String(Math.round(v * 10) / 10);
 function score(c) {
   let got = 0, ref = 0, left = 0;
   for (const g of c.gr) {
-    const r = g.att ? Math.max(0, 10 - absN(c)) / 10 : g.got === '' ? null : Math.min(1, g.got / g.max);
+    const r = g.att ? Math.max(0, g.w - absN(c)) / g.w : g.got === '' ? null : Math.min(1, g.got / g.max);
     if (r == null) left += g.w; else { got += g.w * r; ref += g.w; }
   }
   return { got, ref, left, proj: ref ? got / ref * 100 : 0 };
@@ -106,7 +118,7 @@ function did(k) {
 }
 
 /* ---------- 화면 ---------- */
-let timer = 0, clean = null;
+let openSyl = false, timer = 0, clean = null;
 const go = p => { location.hash = '#/' + p; };
 const crumbs = (...L) => h('nav', { className: 'crumb', 'aria-label': '폴더 위치' }, L.map(([t, p], i) => [i ? h('span', { 'aria-hidden': 'true' }, '›') : null, p == null ? h('span', { 'aria-current': 'page' }, t) : h('a', { href: '#/' + p }, t)]));
 
@@ -185,7 +197,7 @@ function course(c) {
       const S = score(c); big.textContent = fmt(S.got); const g = GP.find(x => S.proj >= x[2]);
       sub.textContent = S.left ? '이 흐름이면 ' + fmt(S.proj) + '점, 예상 ' + g[0] : '100점 중, 예상 ' + g[0];
       fg.setAttribute('stroke-dasharray', S.got + ' 200'); lost.setAttribute('stroke-dasharray', S.ref + ' 200');
-      cells.forEach(([e, g2]) => { e.textContent = g2.att ? fmt(Math.max(0, 10 - absN(c))) : g2.got === '' ? '—' : fmt(g2.w * Math.min(1, g2.got / g2.max)); });
+      cells.forEach(([e, g2]) => { e.textContent = g2.att ? fmt(Math.max(0, g2.w - absN(c))) : g2.got === '' ? '—' : fmt(g2.w * Math.min(1, g2.got / g2.max)); });
       need.textContent = '';
       if (S.left) {
         need.append(h('h4', {}, '남은 시험에서 필요한 점수'), h('div', {}, [70, 80, 90].map(t => { const n = (t - S.got) / S.left * 100; return h('p', {}, h('small', {}, '총점 ' + t), h('b', { className: n > 100 || n <= 0 ? 's' : '' }, n <= 0 ? '이미 넘었어요' : n > 100 ? '어려워요' : Math.ceil(n) + '점'), h('span', {}, h('i', { className: n <= 60 ? 'ok' : n <= 85 ? 'mid' : 'hard', style: 'width:' + Math.max(0, Math.min(100, n)) + '%' }))); })));
@@ -203,8 +215,46 @@ function course(c) {
   for (const [m, t] of [['p', '진도'], ['g', '성적']]) tabs.append(h('button', { type: 'button', 'data-m': m, onclick: () => setM(m) }, t));
   left.append(tabs, addB, list, box); drawList(); drawFiles(); setM(mode[c.id] || 'p');
   return [side(c.id), h('div', { className: 'vw' },
-    h('section', { className: 'hero2', style: '--c:' + c.c }, crumbs(['2026년 2학기', ''], [c.n]), h('h2', { tabIndex: -1 }, c.n), h('p', {}, c.cr + '학점 ' + c.k + ' · ' + c.slots.map(s => DN[s[0]] + ' ' + s[1]).join(' · ') + ' · ' + c.room)),
+    h('section', { className: 'hero2', style: '--c:' + c.c }, crumbs(['2026년 2학기', ''], [c.n]), h('h2', { tabIndex: -1 }, c.n), h('p', {}, c.cr + '학점 ' + c.k + ' · ' + c.slots.map(s => DN[s[0]] + ' ' + s[1]).join(' · ') + ' · ' + c.room),
+      c.exam ? h('p', { className: 'exs' }, c.exam.map(([n, d]) => { const k = Math.round((d - new Date(2026, 10, 10)) / DAY); return h('span', {}, n + ' ' + mdw(d) + (k > 0 ? ' D-' + k : '')); })) : null,
+      h('button', { type: 'button', className: 'syb', 'aria-haspopup': 'dialog', onclick: () => syllabus(c) }, h('i', { 'aria-hidden': 'true' }, h('b'), h('b'), h('b'), h('b')), h('span', {}, h('small', {}, '강의계획서'), '눌러서 열기'))),
     h('div', { className: 'g2 c' }, left, files))];
+}
+
+/* 강의계획서 */
+function dialog(cls, label, ...kids) {
+  const D = h('dialog', { className: 'dlg ' + cls, 'aria-label': label }, kids);
+  D.addEventListener('close', () => D.remove()); D.addEventListener('click', e => { if (e.target === D) D.close(); });
+  root.append(D); D.showModal(); return D;
+}
+function syllabus(c) {
+  did('syl');
+  const [goal, gr, plan] = SYL[c.id], ex = examsOf(c), row = (t, L) => h('tr', {}, L.map(x => h(t, {}, x)));
+  const D = dialog('syl', c.n + ' 강의계획서',
+    h('header', {}, h('h3', {}, c.n + ' 강의계획서'), h('button', { type: 'button', className: 'b pri', onclick: () => { D.close(); readSyl(c); } }, '성적·시험 읽기'), h('button', { type: 'button', className: 'tl', 'aria-label': '닫기', onclick: () => D.close() }, ico('x'))),
+    h('div', { className: 'desk', tabIndex: 0, role: 'region', 'aria-label': '강의계획서 내용' }, h('div', { className: 'paper' },
+      h('h1', {}, '2026학년도 2학기 강의계획서'),
+      h('table', {}, h('tbody', {}, h('tr', {}, h('th', {}, '과목명'), h('td', {}, c.n), h('th', {}, '학점'), h('td', {}, c.cr + '학점 (' + c.k + ')')), h('tr', {}, h('th', {}, '강의 시간'), h('td', {}, c.slots.map(s => DN[s[0]] + ' ' + s[1]).join(', ')), h('th', {}, '강의실'), h('td', {}, c.room)))),
+      h('h2', {}, '1. 수업 목표'), h('p', {}, goal),
+      h('h2', {}, '2. 성적 평가'), h('table', {}, h('tbody', {}, row('th', gr.map(g => g[0]).concat('합계')), row('td', gr.map(g => g[1] + '%').concat('100%')))),
+      h('h2', {}, '3. 시험 일정'), ex.map(([n, d]) => h('p', {}, n + ' ' + (d.getMonth() + 1) + '월 ' + d.getDate() + '일')),
+      h('h2', {}, '4. 주차별 계획'), h('table', { className: 'plan' }, h('tbody', {}, row('th', ['주차', '내용']), plan.split(', ').map((t, i) => row('td', [String(i + 1), t])), row('td', ['16', ex[1][0]]))))));
+}
+function readSyl(c) {
+  const items = SYL[c.id][1].map(([n, w]) => ({ n, w })), ex = examsOf(c), sum = h('span', { className: 'sm', 'aria-live': 'polite' });
+  const upd = () => { const t = items.reduce((a, x) => a + x.w, 0); sum.textContent = '합계 ' + fmt(t) + '%'; sum.classList.toggle('bad', t !== 100); okB.disabled = t !== 100 && cg.checked; };
+  const cg = h('input', { type: 'checkbox', checked: true, onchange: () => upd() }), ce = h('input', { type: 'checkbox', checked: true });
+  const okB = h('button', { type: 'submit', className: 'b pri' }, '넣기');
+  const D = dialog('', '강의계획서에서 찾은 내용', h('form', { method: 'dialog', onsubmit: e => {
+    e.preventDefault();
+    if (cg.checked) { const old = c.gr; c.gr = items.filter(x => x.w > 0).map((x, i) => { const o = old.find(q => q.n === x.n) || (i < 2 ? old[i] : null); return x.n === '출석' ? { n: x.n, w: x.w, att: 1 } : { n: x.n, w: x.w, max: 100, got: o && !o.att ? o.got : '' }; }); mode[c.id] = 'g'; }
+    if (ce.checked) c.exam = ex;
+    D.close(); render(true);
+  } }, h('h3', {}, '강의계획서에서 찾은 내용'), h('p', { className: 'wh' }, '고친 뒤 넣을 것만 골라 주세요.'),
+    h('div', { className: 'rd' }, h('label', {}, cg, h('b', {}, '성적 반영 비율'), sum), items.map(x => h('div', {}, h('span', {}, x.n), h('input', { type: 'number', min: 0, max: 100, inputMode: 'numeric', value: x.w, 'aria-label': x.n + ' 비율', oninput: e => { x.w = Math.max(0, Math.min(100, +e.target.value || 0)); upd(); } }), '%'))),
+    h('div', { className: 'rd' }, h('label', {}, ce, h('b', {}, '시험 날짜')), ex.map(([n, d]) => h('div', {}, h('span', {}, n), h('b', {}, mdw(d))))),
+    h('div', { className: 'rw' }, h('button', { type: 'button', className: 'b', onclick: () => D.close() }, '취소'), okB)));
+  upd();
 }
 
 /* 진도 적기 */
@@ -339,6 +389,7 @@ function render(user) {
   const a = location.hash.replace(/^#\/?/, '').split('/'), c = byId(a[0] === 'note' || a[0] === 'doc' ? 'os' : a[0]);
   const f = c && (a[0] === 'note' ? cpu : a[0] === 'doc' ? report : c.files.find(x => x.id === a[1])), pg = a[0] === 'note' ? 2 : +a[2];
   root.replaceChildren(...(f ? f.k === 'doc' ? doc(c, f) : note(c, f, pg) : c ? course(c) : semester()));
+  if (openSyl && c && !f) { openSyl = false; syllabus(c); return; }
   if (user) { const t = root.querySelector('h2'); if (t) t.focus({ preventScroll: true }); }
 }
 addEventListener('hashchange', () => { if (/^#(\/|$)/.test(location.hash) || !location.hash) render(true); });
@@ -348,5 +399,5 @@ const box = document.getElementById('box'), fb = document.getElementById('full')
 const full = on => { box.classList.toggle('max', on); document.documentElement.classList.toggle('lock', on); fb.setAttribute('aria-pressed', String(on)); fb.lastChild.textContent = on ? '작게 보기' : '크게 보기'; };
 fb.prepend(ico('full')); fb.onclick = () => full(!box.classList.contains('max'));
 addEventListener('keydown', e => { if (e.key === 'Escape' && box.classList.contains('max') && !root.querySelector('dialog[open]')) full(false); });
-document.querySelectorAll('[data-do]').forEach(b => b.addEventListener('click', () => { if (b.dataset.do === 'grade') mode.os = 'g'; if (b.dataset.do === 'prog') mode.os = 'p'; if (location.hash === b.getAttribute('href')) render(true); if (innerWidth < 721) full(true); else box.scrollIntoView({ block: 'nearest' }); }));
+document.querySelectorAll('[data-do]').forEach(b => b.addEventListener('click', () => { if (b.dataset.do === 'grade') mode.os = 'g'; if (b.dataset.do === 'prog') mode.os = 'p'; openSyl = b.dataset.do === 'syl'; if (location.hash === b.getAttribute('href')) render(true); if (innerWidth < 721) full(true); else box.scrollIntoView({ block: 'nearest' }); }));
 })();
