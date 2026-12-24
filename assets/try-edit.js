@@ -8,7 +8,7 @@ Object.assign(I, {
   shp: 'M4 4h9v9H4zM14.5 9a6 6 0 11-6 6', cap: 'M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4M8.5 8.500h7v7h-7z', txt: 'M3.5 5h17v14h-17zM8.5 9.500h7M12 9.500V15', eq: 'M17.5 7V5h-11l6 7-6 7h11v-2', er: 'M9 19.500l-5-5L14 4.500l6 6-9 9zM9.5 9l6 6M9 19.500h11', laser: 'M4 20l9.5-9.5 2 2L6 22zM16 8l1-1M19 5.500h.01M20 9.500h.5M15 4V3.5', img: 'M4 5h16v14H4zM8.5 11a1.5 1.5 0 100-3 1.5 1.5 0 000 3zM4 17l5-4 3 2.5 4-4 4 4',
   mic: 'M12 3.500a3 3 0 00-3 3V11a3 3 0 006 0V6.500a3 3 0 00-3-3zM6 11a6 6 0 0012 0M12 17v3.5', add: 'M6 3h8l4 4v14H6zM12 10v7M8.5 13.500h7', more: 'M12 3.500a8.5 8.5 0 100 17 8.5 8.5 0 000-17zM8.3 12h.01M12 12h.01M15.7 12h.01', redo: 'M16 5l4 4-4 4M20 9H10a5 5 0 000 10h3',
   grid: 'M4 4h6.500v6.500H4zM13.5 4H20v6.500h-6.500zM4 13.500h6.500V20H4zM13.5 13.500H20V20h-6.500z', mark: 'M6.5 3.500h11v17l-5.5-4-5.5 4z', dots: 'M5 12h.01M12 12h.01M19 12h.01', down: 'M7 10l5 5 5-5', lock: 'M5.5 10.500h13v10h-13zM8 10.500v-3a4 4 0 018 0v3', auto: 'M4 7h16M4 17h16M12 9.500v5M10 11l2-2 2 2M10 13l2 2 2-2', line: 'M4 19L20 5', cover: 'M4 9h16v6H4z', quiz: 'M9 7h11M9 12h11M9 17h11M4 7l1 1 2-2M4 12l1 1 2-2M5 17h.01',
-  rect: 'M6 5h12a2 2 0 012 2v10a2 2 0 01-2 2H6a2 2 0 01-2-2V7a2 2 0 012-2z', dia: 'M12 3.500l8.5 8.5-8.5 8.500L3.5 12z', oval: 'M12 4a8 8 0 100 16 8 8 0 000-16z', dash: 'M4 19l3-2.600M10 13.800l3-2.600M16 8.600L20 5', arrow: 'M4 20L20 4M11 4h9v9', play: 'M8 5l11 7-11 7z', stop: 'M7 7h10v10H7z', pause: 'M8.5 6v12M15.5 6v12', find: 'M10.5 4a6.5 6.5 0 100 13 6.5 6.5 0 000-13zM15.5 15.500L20 20', up: 'M7 14l5-5 5 5',
+  rect: 'M6.5 6h11a3 3 0 013 3v6a3 3 0 01-3 3h-11a3 3 0 01-3-3V9a3 3 0 013-3z', dia: 'M12 3.500l8.5 8.5-8.5 8.500L3.5 12z', oval: 'M12 4c4.7 0 8.5 3.6 8.5 8s-3.8 8-8.5 8-8.5-3.6-8.5-8S7.3 4 12 4z', dash: 'M4 19l2.4-2.1M8.400 15.200l2.400-2.100M12.800 11.300l2.400-2.100M17.200 7.400L20 5', arrow: 'M4 19L20 5M13.500 5H20v6.500', play: 'M8 5l11 7-11 7z', stop: 'M7 7h10v10H7z', pause: 'M8.5 6v12M15.5 6v12', find: 'M10.5 4a6.5 6.5 0 100 13 6.5 6.5 0 000-13zM15.5 15.500L20 20', up: 'M7 14l5-5 5 5',
   al: 'M4 6h16M4 10h10M4 14h16M4 18h10', ac: 'M4 6h16M7 10h10M4 14h16M7 18h10', ar: 'M4 6h16M10 10h10M4 14h16M10 18h10', aj: 'M4 6h16M4 10h16M4 14h16M4 18h16', ol: 'M10 6h10M10 12h10M10 18h10M4 4.500l1.5-.8V8M4 11h2.500L4 14.500h2.500M4 17h2.500l-1.5 1.500c2 0 2 2-1 2', out: 'M4 5h16M11 10h9M11 14h9M4 19h16M7.5 9.500L4.5 12l3 2.5', ind: 'M4 5h16M11 10h9M11 14h9M4 19h16M4.5 9.500l3 2.5-3 2.5', lh: 'M11 6h9M11 12h9M11 18h9M5.5 4v16M3.5 6l2-2 2 2M3.5 18l2 2 2-2', para: 'M17 4v16M12.5 20V4H19M12.5 4a4.5 4.5 0 000 9',
   brk: 'M6 3v5h12V3M6 21v-5h12v5M3 12h3M9 12h3M15 12h3M20.5 12h.5', hr: 'M4 12h16M8 7h8M8 17h8', link: 'M10 14a4 4 0 005.7 0l3-3A4 4 0 0013 5.300l-1 1M14 10a4 4 0 00-5.7 0l-3 3A4 4 0 0011 18.700l1-1', date: 'M4 6h16v14H4zM4 10h16M8 3.500V7M16 3.500V7', sym: 'M8 20H4.500v-2H8a7 7 0 118 0h3.500v2H16', paper: 'M6 3h9l4 4v14H6zM14.5 3v5H19', rot: 'M4 8h10v10H4zM17 6h3v7M18 11l2 2 2-2', mg: 'M4 3h16v18H4zM8 7h8v10H8z', cnt: 'M5 6V4.500h14V6M12 4.500V19M9.5 19h5', ink: 'M4 19c4 0 3-5 6-5s1 4 4 4 3-2 6-2M13 11l6-7 2 2-6 6-2.5.5z'
 });
@@ -16,7 +16,7 @@ const clamp = (v, a, b) => Math.max(a, Math.min(b, v)), esc = s => s.replace(/[&
 const KIND = { b: '볼펜', p: '연필', f: '만년필' };
 const TOOLS = [['pen', '펜'], ['hl', '형광펜'], ['stk', '가림 스티커'], ['lasso', '올가미'], ['shp', '도형'], ['cap', '캡처'], ['txt', '글상자'], ['eq', '수식'], ['er', '지우개'], ['laser', '레이저 포인터'], ['img', '사진']];
 const RANGE = { b: [.5, 12, .1], p: [.5, 12, .1], f: [.5, 14, .1], hl: [6, 70, 1], stk: [8, 80, 1], er: [6, 90, 1] };
-const LASER = ['#ff3b30', '#ff9f0a', '#34c759', '#0a84ff', '#bf5af2'], INKS = ['#17191d', '#d62f2f', '#e8590c', '#14854a', '#1d5bd8', '#8a3ffc'];
+const LASER = ['#ff3b30', '#ff9f0a', '#34c759', '#0a84ff', '#bf5af2'], INKS = ['#1d1f24', '#d62f2f', '#e8590c', '#14854a', '#1d5bd8', '#8a3ffc'];
 const SWATCH = ['#17191d', '#5f646d', '#a0a6b0', '#ffffff', '#7a4a21', '#d62f2f', '#e8590c', '#f2b705', '#14854a', '#00a19a', '#0a84ff', '#1d5bd8', '#3f37c9', '#8a3ffc', '#d6336c', '#ffd400', '#7ee36b', '#ff8fc8', '#6ccfff', '#ffa64d'];
 const LIGHT = ['#fff3a3', '#ffd8a8', '#ffc9de', '#d3f9d8', '#c5f6fa', '#d0ebff', '#e5dbff', '#e9ecef'];
 const TAPES = ['민트 테이프', '노란 메모지', '분홍 물방울', '흐림'];
@@ -24,7 +24,7 @@ const FONTS = [['Pretendard Variable', '프리텐다드'], ['Malgun Gothic', '�
 const ff = f => `'${f}',${/Batang|Times/.test(f) ? "'AppleMyungjo',serif" : /Courier/.test(f) ? 'monospace' : "'Pretendard Variable',sans-serif"}`;
 /* 도구 설정은 파일을 옮겨 다녀도 이어져요 */
 const T = { tool: 'pen', prev: 'pen', kind: 'b', size: { b: [1.5, 2.5, 4], p: [1.5, 2.5, 4], f: [2, 3.5, 6], hl: [20, 28, 48], stk: [14, 22, 34], er: [12, 24, 48] }, at: { b: 1, p: 1, f: 1, hl: 0, stk: 1, er: 1 },
-  col: { pen: '#17191d', hl: '#ffd400' }, cols: { pen: ['#17191d', '#1d5bd8', '#d62f2f', '#14854a', '#8a3ffc'], hl: ['#ffd400', '#7ee36b', '#ff8fc8', '#6ccfff', '#ffa64d'] }, stab: 3, hook: 4, press: true, hlAuto: true, hlLine: false, stkAuto: true, stk: 0, lasso: 'free', er: 'stroke', shp: 'rect', shpC: '#17191d', shpW: 2, las: LASER[0], lock: false, finger: true, penSeen: false, txt: { ff: 'Pretendard Variable', fs: 14, fc: '#17191d', lh: 1.5, al: 'left', bg: '', bd: '' } };
+  col: { pen: '#17191d', hl: '#ffd400' }, cols: { pen: ['#17191d', '#1d5bd8', '#d62f2f', '#14854a', '#8a3ffc'], hl: ['#ffd400', '#7ee36b', '#ff8fc8', '#6ccfff', '#ffa64d'] }, stab: 3, hook: 4, press: true, hlAuto: true, hlLine: false, stkAuto: true, stk: 0, lasso: 'free', er: 'stroke', shp: 'rect', shpC: '#1d1f24', shpW: 2, las: LASER[0], lock: false, finger: true, penSeen: false, txt: { ff: 'Pretendard Variable', fs: 14, fc: '#17191d', lh: 1.5, al: 'left', bg: '', bd: '' } };
 const sizeKey = () => T.tool === 'pen' ? T.kind : T.tool, sizeOf = k => T.size[k][T.at[k]];
 const btn = (cls, lab, on, ...kids) => h('button', { type: 'button', className: cls, title: lab, 'aria-label': lab, onclick: on }, kids);
 const tabs = [];
@@ -57,18 +57,11 @@ const confirmBox = (t, sub, yes, ok) => { const D = dialog('', t, h('form', { on
 
 /* ---------- 획 계산 ---------- */
 const box4 = s => [s.x, s.y, s.x + s.w, s.y + s.h];
-function outline(s) {
-  const { x1, y1, x2, y2 } = s, mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
-  if (s.k === 'rect') return [x1, y1, x2, y1, x2, y2, x1, y2, x1, y1]; if (s.k === 'dia') return [mx, y1, x2, my, mx, y2, x1, my, mx, y1];
-  if (s.k === 'oval') { const o = []; for (let i = 0; i <= 40; i++) o.push(mx + (x2 - x1) / 2 * Math.cos(i * Math.PI / 20), my + (y2 - y1) / 2 * Math.sin(i * Math.PI / 20)); return o; }
-  return [x1, y1, x2, y2];
-}
-const flat = s => { if (s.t === 'shp') return outline(s); if (s.t === 'pen') { const o = []; for (let i = 0; i < s.p.length; i += 3) o.push(s.p[i], s.p[i + 1]); return o; } if (s.t === 'hl') return s.p; const [a, b, c, d] = box4(s); return [a, b, c, b, c, d, a, d, a, b]; };
+const flat = s => { if (s.t === 'pen') { const o = []; for (let i = 0; i < s.p.length; i += 3) o.push(s.p[i], s.p[i + 1]); return o; } if (s.t === 'hl') return s.p; const [a, b, c, d] = box4(s); return [a, b, c, b, c, d, a, d, a, b]; };
 const bound = L => { let a = 9, b = 9, c = -9, d = -9; for (const s of L) { const p = flat(s); for (let i = 0; i < p.length; i += 2) { a = Math.min(a, p[i]); c = Math.max(c, p[i]); b = Math.min(b, p[i + 1]); d = Math.max(d, p[i + 1]); } } return [a, b, c, d]; };
 function xf(s, kx, ky, ax, ay, dx, dy) {
   const X = v => ax + (v - ax) * kx + dx, Y = v => ay + (v - ay) * ky + dy, n = Object.assign({}, s);
   if (s.p) { const st = s.t === 'pen' ? 3 : 2; n.p = s.p.map((v, i) => i % st === 0 ? X(v) : i % st === 1 ? Y(v) : v); n.w = s.w * kx; }
-  else if (s.t === 'shp') Object.assign(n, { x1: X(s.x1), y1: Y(s.y1), x2: X(s.x2), y2: Y(s.y2) });
   else { Object.assign(n, { x: X(s.x), y: Y(s.y), w: s.w * kx, h: s.h * ky }); if (s.z) n.z = s.z * kx; }
   return n;
 }
@@ -76,34 +69,71 @@ function dist(p, x, y) { let m = 9; for (let i = 0; i < p.length - 1; i += 2) { 
 const inside = (s, x, y) => x >= s.x && x <= s.x + s.w && y >= s.y && y <= s.y + s.h;
 /* 지우개가 지나간 자리만 남기고 자르기 */
 function cut(s, x, y, R) {
-  const st = s.t === 'pen' ? 3 : 2, src = s.t === 'shp' ? outline(s).flatMap((v, i) => i % 2 ? [v, .5] : [v]) : s.p, n = s.t === 'shp' ? 3 : st, base = s.t === 'shp' ? { t: 'pen', k: 'b', c: s.c, w: s.w } : s, D = [];
+  const n = s.t === 'pen' ? 3 : 2, src = s.p, D = [];
   for (let i = 0; i < src.length; i += n) { const a = src.slice(i, i + n), b = src.slice(i + n, i + 2 * n); D.push(a); if (b.length) { const m = Math.min(400, Math.ceil(Math.hypot(b[0] - a[0], b[1] - a[1]) / (R / 3))); for (let k = 1; k < m; k++) D.push(a.map((v, q) => v + (b[q] - v) * k / m)); } }
   const out = []; let cur = [];
-  for (const q of D) if (Math.hypot(q[0] - x, q[1] - y) < R + s.w / 1600) { if (cur.length > 1) out.push(cur); cur = []; } else cur.push(q);
-  if (cur.length > 1) out.push(cur); return out.map(c => Object.assign({}, base, { p: c.flat() }));
+  for (const q of D) if (Math.hypot(q[0] - x, q[1] - y) < R + s.w / 1800) { if (cur.length > 1) out.push(cur); cur = []; } else cur.push(q);
+  if (cur.length > 1) out.push(cur); return out.map(c => Object.assign({}, s, { p: c.flat() }));
 }
-/* 멈추면 도형으로: 직선, 원, 네모, 마름모 */
-function shapeOf(s) {
-  const p = flat(s), [a, b, c, d] = bound([s]), n = p.length; let len = 0, area = 0;
-  for (let i = 2; i < n; i += 2) len += Math.hypot(p[i] - p[i - 2], p[i + 1] - p[i - 1]);
-  for (let i = 0; i < n; i += 2) { const j = (i + 2) % n; area += p[i] * p[j + 1] - p[j] * p[i + 1]; }
-  const gap = Math.hypot(p[0] - p[n - 2], p[1] - p[n - 1]), base = { t: 'shp', c: s.c, w: s.w };
-  if (len < .04) return null; if (gap / len > .9) return Object.assign(base, { k: 'line', x1: p[0], y1: p[1], x2: p[n - 2], y2: p[n - 1] });
-  if (gap > len * .22) return null; const r = Math.abs(area) / 2 / ((c - a) * (d - b)); return Object.assign(base, { k: r > .87 ? 'rect' : r > .64 ? 'oval' : 'dia', x1: a, y1: b, x2: c, y2: d });
+/* ---------- 도형 ----------
+   앱처럼 도형도 만년필 획이에요. 매끈한 바깥선을 살짝 흔들고, 끝이 시작점을 조금 지나가고, 필압이 오르내려요. */
+const dice = seed => { let v = seed % 2147483646 + 1; return () => (v = v * 16807 % 2147483647) / 2147483647; };
+const even = (L, gap) => { const out = [L[0]]; let need = gap; for (let i = 1; i < L.length; i++) { let [x, y] = L[i - 1]; const [tx, ty] = L[i]; let d = Math.hypot(tx - x, ty - y); while (d >= need) { const k = need / d; x += (tx - x) * k; y += (ty - y) * k; d -= need; need = gap; out.push([x, y]); } need -= d; } const e = L[L.length - 1], z = out[out.length - 1]; if (Math.hypot(e[0] - z[0], e[1] - z[1]) > gap * .3) out.push(e); return out; };
+/* 꼭짓점마다 cut 만큼 물러나 둥글게 잇기. h는 곡선이 꼭짓점에 붙는 정도 */
+const soft = (V, cut, hd) => { const out = []; V.forEach((v, i) => { const side = q => { const d = Math.hypot(q[0] - v[0], q[1] - v[1]) || 1, c = cut(d) / d; return [v[0] + (q[0] - v[0]) * c, v[1] + (q[1] - v[1]) * c]; }, a = side(V[(i + V.length - 1) % V.length]), b = side(V[(i + 1) % V.length]); for (let k = 0; k <= 9; k++) { const t = k / 9, u = 1 - t, m = n => { const p = a[n] + (v[n] - a[n]) * hd, q = b[n] + (v[n] - b[n]) * hd; return u * u * u * a[n] + 3 * u * u * t * p + 3 * u * t * t * q + t * t * t * b[n]; }; out.push([m(0), m(1)]); } }); return out.concat([out[0]]); };
+function ringOf(k, x1, y1, x2, y2) {
+  const l = Math.min(x1, x2), t = Math.min(y1, y2), r = Math.max(x1, x2), b = Math.max(y1, y2), cx = (l + r) / 2, cy = (t + b) / 2;
+  if (k === 'oval') return Array.from({ length: 101 }, (_, i) => [cx + (r - l) / 2 * Math.sin(i * Math.PI / 50), cy - (b - t) / 2 * Math.cos(i * Math.PI / 50)]);
+  return k === 'rect' ? soft([[l, t], [r, t], [r, b], [l, b]], () => Math.min(r - l, b - t) * .14, .5523) : soft([[cx, t], [r, cy], [cx, b], [l, cy]], d => d * .16, 2 / 3);
 }
+function shake(L, amp, rnd, tail) {
+  const a = 1 + rnd() * 1.5, b = 3 + rnd() * 2, pa = rnd() * 6.28, pb = rnd() * 6.28, n = L.length - 1, over = tail / (1 + tail);
+  return L.map(([x, y], i) => { const p = L[Math.max(0, i - 1)], q = L[Math.min(n, i + 1)], d = Math.hypot(q[0] - p[0], q[1] - p[1]) || 1, t = i / n, u = t * (1 + tail) * 6.28, o = amp * (.65 * Math.sin(a * u + pa) + .35 * Math.sin(b * u + pb) + (tail ? Math.max(0, (t - 1 + over) / over) * 1.2 : 0)); return [x - (q[1] - p[1]) / d * o, y + (q[0] - p[0]) / d * o]; });
+}
+function pressed(L, rnd, dab) {
+  let len = 0; for (let i = 1; i < L.length; i++) len += Math.hypot(L[i][0] - L[i - 1][0], L[i][1] - L[i - 1][1]);
+  const f = Math.max(2, len / .3) * (.8 + rnd() * .4), wave = [[1, .42], [2.4 + rnd() * .6, .26], [5 + rnd(), .13]].map(([m, s]) => [m * f * 6.28, s, rnd() * 6.28]), start = dab ? .22 : .07 + rnd() * .04, end = dab ? .3 : .1 + rnd() * .06, top = .58 + rnd() * .1, hard = dab ? [] : [rnd(), rnd()].slice(rnd() < .5 ? 1 : 0).map(v => .15 + v * .7);
+  return L.flatMap(([x, y], i) => { const t = L.length > 1 ? i / (L.length - 1) : .5, e = Math.sin(Math.min(1, t / start) * Math.PI / 2) * (1 - Math.pow(1 - Math.min(1, (1 - t) / end), 2.2)), more = .126 * Math.max(0, ...hard.map(p => Math.exp(-(((t - p) / .035) ** 2)))), w = dab ? 0 : wave.reduce((a, [m, s, p]) => a + s * Math.sin(m * t + p), 0); return [x, y, clamp(.12 + (top - .12 + w + more * .6) * e, .06, .294 + more)]; });
+}
+function shapeInk(k, x1, y1, x2, y2, seed, c, size) {
+  const rnd = dice(seed), len = Math.hypot(x2 - x1, y2 - y1), w = size / 900, amp = clamp(Math.max(Math.abs(x2 - x1), Math.abs(y2 - y1), len * .7) * .004, .0005, .0013), ink = (L, dab) => ({ t: 'pen', k: 'f', c, w: size * 1.15, p: pressed(L, rnd, dab) });
+  if (/rect|dia|oval/.test(k)) { const L = even(ringOf(k, x1, y1, x2, y2), .0035); L.pop(); const n = L.length, tail = .05 + rnd() * .05, from = Math.floor(rnd() * n); return [ink(shake(Array.from({ length: n + 1 + Math.max(2, Math.round(n * tail)) }, (_, i) => L[(from + i) % n]), amp, rnd, tail))]; }
+  const bow = (rnd() * 2 - 1) * Math.min(len * .008, .0035), n = clamp(Math.round(len / .006), 8, 80), body = shake(Array.from({ length: n + 1 }, (_, i) => { const t = i / n, o = Math.sin(Math.PI * t) * bow / (len || 1); return [x1 + (x2 - x1) * t - (y2 - y1) * o, y1 + (y2 - y1) * t + (x2 - x1) * o]; }), amp * .45, rnd, 0);
+  if (k === 'line') return [ink(body)];
+  if (k === 'dash') { const L = even(body, .0015), on = Math.max(3, Math.round(Math.max(.011, w * 4.2) / .0015)), off = Math.max(3, Math.round(Math.max(.008, w * 3) / .0015)), out = []; for (let i = 0; i < L.length - 1; i += on + off) out.push(ink(L.slice(i, i + on + 1), true)); return out; }
+  const e = body[n], b = body[n - 3], a = Math.atan2(e[1] - b[1], e[0] - b[0]), hl = Math.min(len * .35, Math.max(.016, w * 7)), sp = .46 + rnd() * .08, tip = d => [e[0] - Math.cos(a + d) * hl, e[1] - Math.sin(a + d) * hl];
+  return [ink(body), ink(shake(even([tip(-sp), e, tip(sp)], .002), amp * .3, rnd, 0), true)];
+}
+/* 그리다가 멈추면: 끝이 열린 선은 직선, 닫힌 선은 원·타원·삼각형·사각형·다각형. null이면 그대로 둬요 */
+const NAMES = { circle: '원', oval: '타원', 3: '삼각형', 4: '사각형' };
+function guess(s) {
+  const f = flat(s), raw = []; for (let i = 0; i < f.length; i += 2) raw.push([f[i], f[i + 1]]);
+  const [a, b, c, d] = bound([s]), D = Math.hypot(c - a, d - b), hyp = (p, q) => Math.hypot(p[0] - q[0], p[1] - q[1]); let len = 0; raw.forEach((p, i) => { if (i) len += hyp(p, raw[i - 1]); });
+  if (D < .03) return null; if (raw.length < 8 || hyp(raw[0], raw[raw.length - 1]) > D * .28 || len < D * 1.6) return { line: 1 };
+  const P = even(raw, len / 96), n = P.length, cx = P.reduce((t, p) => t + p[0], 0) / n, cy = P.reduce((t, p) => t + p[1], 0) / n, seg = (p, u, v) => dist([u[0], u[1], v[0], v[1]], p[0], p[1]);
+  /* 원과 타원: 점이 퍼진 방향과 크기로 맞춰요 */
+  let xx = 0, yy = 0, xy = 0; for (const [x, y] of P) { xx += (x - cx) ** 2 / n; yy += (y - cy) ** 2 / n; xy += (x - cx) * (y - cy) / n; } const mid = (xx + yy) / 2, sw = Math.hypot((xx - yy) / 2, xy), th = Math.atan2(2 * xy, xx - yy) / 2, rx = Math.sqrt(2 * (mid + sw)), ry = Math.sqrt(2 * Math.max(1e-9, mid - sw)), turn = (x, y, t) => [x * Math.cos(t) - y * Math.sin(t), x * Math.sin(t) + y * Math.cos(t)];
+  const round = Math.sqrt(rx * ry), eOff = P.reduce((t, p) => { const q = turn(p[0] - cx, p[1] - cy, -th); return t + Math.abs(Math.hypot(q[0] / rx, q[1] / ry) - 1); }, 0) * round / n;
+  /* 다각형: 가장 먼 점부터 시작해 많이 벗어난 점을 꼭짓점으로 더해요 */
+  const far = p => P.reduce((m, q, i) => hyp(p, q) > hyp(p, P[m]) ? i : m, 0), one = far([cx, cy]), idx = [one, far(P[one])].sort((p, q) => p - q);
+  for (let go2 = true; go2 && idx.length < 12;) { go2 = false; for (let i = 0; i < idx.length && !go2; i++) { const u = idx[i], v = idx[(i + 1) % idx.length], m = (v - u + n) % n; let best = -1, off = D * .055; for (let k = 1; k < m; k++) { const o = seg(P[(u + k) % n], P[u], P[v]); if (o > off) { off = o; best = (u + k) % n; } } if (best >= 0) { idx.push(best); idx.sort((p, q) => p - q); go2 = true; } } }
+  let V = idx.map(i => P[i]); for (let i = 0; i < V.length && V.length > 3; i++) { const p = V[(i + V.length - 1) % V.length], q = V[i], r = V[(i + 1) % V.length], t = Math.atan2(q[1] - p[1], q[0] - p[0]) - Math.atan2(r[1] - q[1], r[0] - q[0]); if (Math.abs(Math.atan2(Math.sin(t), Math.cos(t))) < .384 || hyp(p, q) < D * .08) { V.splice(i, 1); i = -1; } }
+  const pOff = V.length < 3 ? 9 : P.reduce((t, p) => t + Math.min(...V.map((v, i) => seg(p, v, V[(i + 1) % V.length]))), 0) / n, shape = () => {
+    if (V.length === 4 && V.every((v, i) => { const p = V[(i + 3) % 4], r = V[(i + 1) % 4]; return Math.abs((p[0] - v[0]) * (r[0] - v[0]) + (p[1] - v[1]) * (r[1] - v[1])) < .342 * hyp(p, v) * hyp(r, v); })) { const i = V.reduce((m, v, k) => hyp(v, V[(k + 1) % 4]) > hyp(V[m], V[(m + 1) % 4]) ? k : m, 0), v = V[i], u = V[(i + 1) % 4]; let t = Math.atan2(u[1] - v[1], u[0] - v[0]); t -= Math.round(t / (Math.PI / 2)) * Math.PI / 2; if (Math.abs(t) < .14) t = 0; const q = V.map(p => turn(p[0], p[1], -t)), xs = q.map(p => p[0]), ys = q.map(p => p[1]), l = Math.min(...xs), r = Math.max(...xs), o = Math.min(...ys), z = Math.max(...ys); V = [[l, o], [r, o], [r, z], [l, z]].map(p => turn(p[0], p[1], t)); }
+    return { n: NAMES[V.length] || '다각형', p: V.concat([V[0]]).flatMap(p => [p[0], p[1], .5, p[0], p[1], .5]) }; };
+  if (V.length > 2 && V.length < 7 && pOff < D * .035 && pOff < eOff * .8) return shape();
+  if (eOff < round * .12) { const cir = ry / rx > .82; let t = th; const near = Math.round(t / (Math.PI / 2)) * Math.PI / 2; if (Math.abs(t - near) < .175) t = near; const p = []; for (let i = 0; i <= 72; i++) { const g = i * Math.PI / 36, q = turn((cir ? (rx + ry) / 2 : rx) * Math.cos(g), (cir ? (rx + ry) / 2 : ry) * Math.sin(g), t); p.push(cx + q[0], cy + q[1], .5); } return { n: cir ? NAMES.circle : NAMES.oval, p }; }
+  return V.length > 2 && V.length < 9 && pOff < D * .045 ? shape() : null;
+}
+/* 거의 수평이나 수직이면 딱 맞춰요 */
+const level = (x0, y0, x, y) => { const k = Math.tan(Math.PI / 60), dx = Math.abs(x - x0), dy = Math.abs(y - y0); return dy <= dx * k ? [x, y0] : dx <= dy * k ? [x0, y] : [x, y]; };
 let grain = null;
 function pencil(c) { grain = grain || {}; if (!grain[c]) { const k = document.createElement('canvas'); k.width = k.height = 64; const x = k.getContext('2d'); x.fillStyle = c; for (let i = 0; i < 4096; i++) { x.globalAlpha = .35 + Math.random() * .6; if (Math.random() > .16) x.fillRect(i % 64, i >> 6, 1, 1); } grain[c] = k; } return grain[c]; }
 function drawOne(x, s, W, dark) {
-  const c = dark && /^#1[79]/.test(s.c) ? '#f4f5f7' : s.c, w = (s.w || 0) / 800 * W; x.globalAlpha = 1; x.setLineDash([]); x.lineCap = x.lineJoin = 'round'; x.strokeStyle = c; x.lineWidth = Math.max(.6, w);
+  const c = dark && /^#1(7|9|d1f)/.test(s.c) ? '#f4f5f7' : s.c, w = (s.w || 0) / 900 * W; x.globalAlpha = 1; x.setLineDash([]); x.lineCap = x.lineJoin = 'round'; x.strokeStyle = c; x.lineWidth = Math.max(.6, w);
   if (s.t === 'hw') { x.save(); x.translate(s.x * W, s.y * W); x.scale(s.w * W / s.vw, s.h * W / s.vh); x.fillStyle = c; x.fill(new Path2D(s.d)); x.restore(); return; }
-  if (s.t === 'hl') { const P = s.p; x.globalAlpha = .45; if (P.length === 4 && Math.abs(P[1] - P[3]) < .001) { x.fillStyle = c; x.beginPath(); const a = Math.min(P[0], P[2]) * W, b = Math.abs(P[2] - P[0]) * W; if (x.roundRect) x.roundRect(a, P[1] * W - w / 2, b, w, w * .28); else x.rect(a, P[1] * W - w / 2, b, w); x.fill(); } else { x.beginPath(); x.moveTo(P[0] * W, P[1] * W); for (let i = 2; i < P.length - 2; i += 2) x.quadraticCurveTo(P[i] * W, P[i + 1] * W, (P[i] + P[i + 2]) / 2 * W, (P[i + 1] + P[i + 3]) / 2 * W); x.lineTo(P[P.length - 2] * W + .1, P[P.length - 1] * W); x.stroke(); } x.globalAlpha = 1; return; }
-  if (s.t === 'shp') {
-    const X1 = s.x1 * W, Y1 = s.y1 * W, X2 = s.x2 * W, Y2 = s.y2 * W; x.beginPath();
-    if (s.k === 'rect' && x.roundRect) x.roundRect(Math.min(X1, X2), Math.min(Y1, Y2), Math.abs(X2 - X1), Math.abs(Y2 - Y1), Math.min(.012 * W, Math.abs(X2 - X1) / 4, Math.abs(Y2 - Y1) / 4));
-    else { const p = outline(s); if (s.k === 'dash') x.setLineDash([w * 3, w * 3]); x.moveTo(p[0] * W, p[1] * W); for (let i = 2; i < p.length; i += 2) x.lineTo(p[i] * W, p[i + 1] * W); if (s.k === 'arrow') { const a = Math.atan2(Y2 - Y1, X2 - X1), L = Math.max(w * 4.5, .014 * W); for (const d of [2.6, -2.6]) { x.moveTo(X2, Y2); x.lineTo(X2 + L * Math.cos(a + d), Y2 + L * Math.sin(a + d)); } } }
-    x.stroke(); x.setLineDash([]); return;
-  }
-  const P = s.p, n = P.length, ww = pr => w * (s.k === 'f' ? .3 + 1.4 * pr : s.k === 'p' ? .75 + .5 * pr : .55 + .9 * pr); if (s.k === 'p') x.strokeStyle = x.createPattern(pencil(c), 'repeat');
+  if (s.t === 'hl') { const P = s.p; x.globalAlpha = .38; if (P.length === 4 && Math.abs(P[1] - P[3]) < .001) { x.fillStyle = c; x.beginPath(); const a = Math.min(P[0], P[2]) * W, b = Math.abs(P[2] - P[0]) * W; if (x.roundRect) x.roundRect(a, P[1] * W - w / 2, b, w, w * .28); else x.rect(a, P[1] * W - w / 2, b, w); x.fill(); } else { x.beginPath(); x.moveTo(P[0] * W, P[1] * W); for (let i = 2; i < P.length - 2; i += 2) x.quadraticCurveTo(P[i] * W, P[i + 1] * W, (P[i] + P[i + 2]) / 2 * W, (P[i + 1] + P[i + 3]) / 2 * W); x.lineTo(P[P.length - 2] * W + .1, P[P.length - 1] * W); x.stroke(); } x.globalAlpha = 1; return; }
+  const P = s.p, n = P.length, ww = pr => w * (s.k === 'f' ? .3 + 1.1 * pr : s.k === 'p' ? .75 + .6 * pr : .85 + .3 * pr); if (s.k === 'p') x.strokeStyle = x.createPattern(pencil(c), 'repeat');
   let ax = P[0] * W, ay = P[1] * W; if (n <= 3) { x.beginPath(); x.lineWidth = Math.max(.8, ww(P[2])); x.moveTo(ax, ay); x.lineTo(ax + .1, ay); x.stroke(); return; }
   for (let i = 3; i < n; i += 3) { const last = i + 3 >= n, bx = last ? P[i] * W : (P[i] + P[i + 3]) / 2 * W, by = last ? P[i + 1] * W : (P[i + 1] + P[i + 4]) / 2 * W; x.beginPath(); x.lineWidth = Math.max(.6, ww(P[i + 2])); x.moveTo(ax, ay); x.quadraticCurveTo(P[i] * W, P[i + 1] * W, bx, by); x.stroke(); ax = bx; ay = by; }
 }
@@ -161,7 +191,7 @@ function frame(c, f, kind) {
   };
   const txtCss = s => `width:${s.w * 100}cqw;font-family:${ff(s.ff)};font-size:${s.fs * s.z / 5.95}cqw;color:${s.fc};line-height:${s.lh};text-align:${s.al};background:${s.bg || 'none'};box-shadow:${s.bd ? 'inset 0 0 0 .2cqw ' + s.bd : 'none'}`;
   const put = (q, i) => { q.li.textContent = q.lx.textContent = q.lt.textContent = ''; for (const s of inkOf(i)) if (s !== V.editing) { if (s.t === 'img') q.li.append(obj(s, i)); else if (s.t === 'txt' || s.t === 'eq') q.lx.append(obj(s, i)); else if (s.t === 'tape') q.lt.append(obj(s, i)); } };
-  const strokes = (a, b, i, W) => { const x = a.getContext('2d'), y = b.getContext('2d'); x.clearRect(0, 0, a.width, a.height); y.clearRect(0, 0, b.width, b.height); const dark = L()[i] && L()[i].bg === '#23262d'; for (const s of inkOf(i)) if (s.t === 'hl') drawOne(x, s, W); else if (/pen|shp|hw/.test(s.t)) drawOne(y, s, W, dark); };
+  const strokes = (a, b, i, W) => { const x = a.getContext('2d'), y = b.getContext('2d'); x.clearRect(0, 0, a.width, a.height); y.clearRect(0, 0, b.width, b.height); const dark = L()[i] && L()[i].bg === '#23262d'; for (const s of inkOf(i)) if (s.t === 'hl') drawOne(x, s, W); else if (/pen|hw/.test(s.t)) drawOne(y, s, W, dark); };
   const paint = V.paint = i => { const q = V.S[i]; if (!q) return; put(q, i); if (q.on) strokes(q.a, q.b, i, q.a.width); };
   const vis = V.vis = () => { const R = sc.getBoundingClientRect(); let best = 0, bv = -1; V.S.forEach((q, i) => { const r = q.el.getBoundingClientRect(), on = r.bottom > R.top - 300 && r.top < R.bottom + 300, W = on ? Math.round(Math.min(2600, r.width * Math.min(2.5, devicePixelRatio || 1))) : 0; if (W !== q.W) { q.W = W; q.on = on; for (const k of [q.a, q.b]) { k.width = W; k.height = Math.round(W * q.r); } if (on) strokes(q.a, q.b, i, W); } const v = Math.min(r.bottom, R.bottom) - Math.max(r.top, R.top); if (v > bv + 1) { bv = v; best = i; } }); if (best !== V.at || chip.dataset.n != V.S.length) { V.at = best; chip.dataset.n = V.S.length; chip.textContent = best + 1 + ' / ' + V.S.length; sideEl.querySelectorAll('.th').forEach((t, i) => t.classList.toggle('on', i === best)); } };
   let vr = 0; sc.addEventListener('scroll', () => { if (!vr) vr = requestAnimationFrame(() => { vr = 0; vis(); }); }, { passive: true });
@@ -208,10 +238,11 @@ function frame(c, f, kind) {
   /* 펜 움직임 */
   const ptr = new Map(); let act = null, pin = null, vel = 0, vraf = 0, hold = 0, tap = null;
   const at = e => [(e.clientX - act.R.left) / act.R.width, (e.clientY - act.R.top) / act.R.width];
-  const liveOn = q => { live.width = q.W || 1; live.height = Math.round((q.W || 1) * q.r); q.el.insertBefore(live, q.lt); }, liveDraw = () => { const x = live.getContext('2d'); x.clearRect(0, 0, live.width, live.height); live.classList.toggle('mul', !!act && !!act.s && act.s.t === 'hl'); if (act && act.s && act.s.t !== 'tape') drawOne(x, act.s, live.width, L()[act.i].bg === '#23262d'); else if (act && act.s) { x.fillStyle = ['#a5ded3', '#ffd95a', '#ffb6cd', '#cfd5dd'][act.s.d]; const W = live.width; x.fillRect(act.s.x * W, act.s.y * W, act.s.w * W, act.s.h * W); } if (act && act.lp) { const W = live.width, P = act.lp; x.strokeStyle = '#1d5bd8'; x.lineWidth = W / 520; x.setLineDash([W / 130, W / 130]); x.fillStyle = 'rgba(29,91,216,.08)'; x.beginPath(); P.forEach((p, k) => k ? x.lineTo(p[0] * W, p[1] * W) : x.moveTo(p[0] * W, p[1] * W)); x.closePath(); x.fill(); x.stroke(); } };
+  const liveOn = q => { live.width = q.W || 1; live.height = Math.round((q.W || 1) * q.r); q.el.insertBefore(live, q.lt); }, liveDraw = () => { const x = live.getContext('2d'); x.clearRect(0, 0, live.width, live.height); live.classList.toggle('mul', !!act && !!act.s && act.s.t === 'hl'); if (act && act.s && act.s.t !== 'tape') drawOne(x, act.s, live.width, L()[act.i].bg === '#23262d'); else if (act && act.many) act.many.forEach(s => drawOne(x, s, live.width, L()[act.i].bg === '#23262d')); else if (act && act.s) { x.fillStyle = ['#a5ded3', '#ffd95a', '#ffb6cd', '#cfd5dd'][act.s.d]; const W = live.width; x.fillRect(act.s.x * W, act.s.y * W, act.s.w * W, act.s.h * W); } if (act && act.lp) { const W = live.width, P = act.lp; x.strokeStyle = '#1d5bd8'; x.lineWidth = W / 520; x.setLineDash([W / 130, W / 130]); x.fillStyle = 'rgba(29,91,216,.08)'; x.beginPath(); P.forEach((p, k) => k ? x.lineTo(p[0] * W, p[1] * W) : x.moveTo(p[0] * W, p[1] * W)); x.closePath(); x.fill(); x.stroke(); } };
   let lr = 0; const liveSoon = () => { if (!lr) lr = requestAnimationFrame(() => { lr = 0; liveDraw(); }); };
-  const wipe = (x, y) => { const R = sizeOf('er') / 1600, a = inkOf(act.i), out = []; let ch = false; for (const s of a) { const o = /img|txt|eq/.test(s.t) ? false : s.t === 'tape' || s.t === 'hw' ? inside(s, x, y) : dist(flat(s), x, y) < R + s.w / 1600; if (!o) { out.push(s); continue; } ch = true; if (T.er === 'part' && /pen|hl|shp/.test(s.t)) out.push(...cut(s, x, y, R)); } if (ch) setInk(act.i, out); act.ring = [x, y]; const e = act.q.ls.querySelector('.ring') || act.q.ls.appendChild(h('div', { className: 'ring' })); e.style.cssText = `left:${(x - R) * 100}cqw;top:${(y - R) * 100}cqw;width:${R * 200}cqw;height:${R * 200}cqw`; };
-  const armHold = () => { clearTimeout(hold); hold = setTimeout(() => { const s = act && act.s; if (!s || act.snap || !/pen|hl/.test(s.t)) return; const n = shapeOf(s); if (!n) return; act.snap = n.k; if (s.t === 'hl') { if (n.k === 'line') act.s = Object.assign({}, s, { p: [n.x1, n.y1, n.x2, n.y2] }); else { act.snap = null; return; } } else act.s = n; liveSoon(); }, 480); };
+  const wipe = (x, y) => { const R = sizeOf('er') / 1800, a = inkOf(act.i), out = []; let ch = false; for (const s of a) { const o = /img|txt|eq/.test(s.t) ? false : s.t === 'tape' || s.t === 'hw' ? inside(s, x, y) : dist(flat(s), x, y) < R + s.w / 1800; if (!o) { out.push(s); continue; } ch = true; if (T.er === 'part' && /pen|hl/.test(s.t)) out.push(...cut(s, x, y, R)); } if (ch) setInk(act.i, out); act.ring = [x, y]; const e = act.q.ls.querySelector('.ring') || act.q.ls.appendChild(h('div', { className: 'ring' })); e.style.cssText = `left:${(x - R) * 100}cqw;top:${(y - R) * 100}cqw;width:${R * 200}cqw;height:${R * 200}cqw`; };
+  const straight = (s, x, y) => { const [a, b] = level(act.x, act.y, x, y); s.p = s.t === 'pen' ? [act.x, act.y, .5, a, b, .5] : [act.x, act.y, a, b]; };
+  const armHold = (x, y) => { clearTimeout(hold); if (x != null) act.still = [x, y]; hold = setTimeout(() => { const s = act && act.s; if (!s || act.snap || !/pen|hl/.test(s.t)) return; const n = s.t === 'pen' ? guess(s) : { line: 1 }; if (!n) return; if (n.line) { const [a, b] = act.now || act.sm; if (Math.hypot(a - act.x, b - act.y) < .02) return; act.snap = 'line'; straight(s, a, b); } else { act.snap = 'fix'; s.p = n.p; toast(n.n); } liveSoon(); }, 550); };
   /* 레이저 */
   let las = [], lasR = 0, lasQ = null; const lasDraw = () => { lasR = 0; if (!lasQ) return; const x = live.getContext('2d'), W = live.width, t = performance.now(); if (!T.lock) las = las.filter(s => (s.live || t - s.end < 1100)); x.clearRect(0, 0, W, live.height); for (const s of las) { x.globalAlpha = s.live || T.lock ? 1 : clamp(1 - (t - s.end - 500) / 600, 0, 1); x.lineCap = x.lineJoin = 'round'; x.shadowColor = s.c; x.shadowBlur = W / 110; for (const [c0, w] of [[s.c, W / 190], ['#fff', W / 520]]) { x.strokeStyle = c0; x.lineWidth = w; x.beginPath(); s.p.forEach((p, k) => k ? x.lineTo(p[0] * W, p[1] * W) : x.moveTo(p[0] * W, p[1] * W)); x.lineTo(s.p[s.p.length - 1][0] * W + .1, s.p[s.p.length - 1][1] * W); x.stroke(); } } x.globalAlpha = 1; x.shadowBlur = 0; if (las.length && !T.lock) lasR = requestAnimationFrame(lasDraw); }, lasSoon = () => { if (!lasR) lasR = requestAnimationFrame(lasDraw); };
 
@@ -226,14 +257,15 @@ function frame(c, f, kind) {
     const H = e.target.closest('.sbx'); if (H && V.sel) { act.mode = e.target.dataset.h || 'move'; act.orig = V.sel.items; act.b = bound(V.sel.items); return; }
     if (V.sel) drop(); if (lasQ !== q || t !== 'laser') { las = []; lasQ = null; } liveOn(q);
     if (t === 'pen') { act.sm = [x, y]; act.s = { t: 'pen', k: T.kind, c: T.col.pen, w: sizeOf(T.kind), p: [x, y, prs(e, 0)] }; armHold(); }
-    else if (t === 'hl') { const l = T.hlAuto && lineAt(i, x, y); act.l = l; act.sm = [x, y]; act.s = { t: 'hl', c: T.col.hl, w: l ? (l[3] - l[2]) * 800 : sizeOf('hl'), p: l ? [x, (l[2] + l[3]) / 2, x, (l[2] + l[3]) / 2] : [x, y, x, y] }; if (!l && !T.hlLine) armHold(); }
-    else if (t === 'stk') { const l = T.stkAuto && lineAt(i, x, y), th = l ? (l[3] - l[2]) * 1.12 : sizeOf('stk') / 800; act.s = { t: 'tape', d: T.stk, id: uid(), x, y: (l ? (l[2] + l[3]) / 2 : y) - th / 2, w: 0, h: th, o: 0 }; }
-    else if (t === 'er') wipe(x, y); else if (t === 'shp') act.s = { t: 'shp', k: T.shp, c: T.shpC, w: [1.5, 3, 5][T.shpW - 1], x1: x, y1: y, x2: x, y2: y };
+    else if (t === 'hl') { const l = T.hlAuto && lineAt(i, x, y); act.l = l; act.sm = [x, y]; act.s = { t: 'hl', c: T.col.hl, w: l ? (l[3] - l[2]) * 900 : sizeOf('hl'), p: l ? [x, (l[2] + l[3]) / 2, x, (l[2] + l[3]) / 2] : [x, y, x, y] }; if (!l && !T.hlLine) armHold(); }
+    else if (t === 'stk') { const l = T.stkAuto && lineAt(i, x, y), th = l ? (l[3] - l[2]) * 1.12 : sizeOf('stk') / 900; act.s = { t: 'tape', d: T.stk, id: uid(), x, y: (l ? (l[2] + l[3]) / 2 : y) - th / 2, w: 0, h: th, o: 0 }; }
+    else if (t === 'er') wipe(x, y); else if (t === 'shp') act.shp = Math.floor(Math.random() * 1e9);
     else if (t === 'lasso' || t === 'cap') act.lp = [[x, y]]; else if (t === 'laser') { lasQ = q; act.las = { c: T.las, p: [[x, y]], live: true }; las.push(act.las); lasSoon(); }
     else if (t === 'img') { const s = inkOf(i).filter(k => k.t === 'img' && inside(k, x, y)).pop(); if (s) { select(i, [s]); act.mode = 'move'; act.orig = V.sel.items; act.b = bound(V.sel.items); } }
     else if (t === 'txt' || t === 'eq') { const s = inkOf(i).filter(k => k.t === t && inside(k, x, y)).pop(); act.hit = s; if (s && t === 'eq') { select(i, [s]); act.mode = 'move'; act.orig = V.sel.items; act.b = bound(V.sel.items); } }
     if (act.s) liveSoon();
   };
+  const shapeTo = (x, y, shift) => { let dx = x - act.x, dy = y - act.y; if (shift) { if (/line|dash|arrow/.test(T.shp)) { const a = Math.round(Math.atan2(dy, dx) / (Math.PI / 4)) * Math.PI / 4, l = Math.hypot(dx, dy); dx = Math.cos(a) * l; dy = Math.sin(a) * l; } else { const m = Math.max(Math.abs(dx), Math.abs(dy)); dx = (dx < 0 ? -1 : 1) * m; dy = (dy < 0 ? -1 : 1) * m; } } act.many = Math.hypot(dx, dy) * act.R.width < 6 ? [] : shapeInk(T.shp, act.x, act.y, act.x + dx, act.y + dy, act.shp, T.shpC, [1.8, 2.8, 4.2][T.shpW - 1]); };
   const prs = (e, sp) => { if (T.kind === 'f' && e.pointerType !== 'pen') return clamp(.75 - sp * 22, .2, .75); return T.press && e.pointerType === 'pen' ? clamp(e.pressure, .05, 1) : .5; };
   const move = e => {
     if (!ptr.has(e.pointerId)) return; ptr.set(e.pointerId, [e.clientX, e.clientY]);
@@ -246,10 +278,10 @@ function frame(c, f, kind) {
       const n = act.orig.map(fn); setInk(act.i, inkOf(act.i).map(s => { const k = cur.indexOf(s); return k < 0 ? s : n[k]; })); V.sel.items = n; placeSel(); return; }
     const evs = e.getCoalescedEvents && e.getCoalescedEvents().length ? e.getCoalescedEvents() : [e];
     for (const g of evs) { const [x, y] = at(g), s = act.s;
-      if (T.tool === 'er') { wipe(x, y); continue; } if (act.lp) { if (T.tool === 'cap' || T.lasso === 'rect') act.lp = [[act.x, act.y], [x, act.y], [x, y], [act.x, y]]; else act.lp.push([x, y]); continue; } if (act.las) { act.las.p.push([x, y]); continue; } if (!s) continue;
-      if (s.t === 'tape') { s.x = Math.min(x, act.x); s.w = Math.abs(x - act.x); } else if (s.t === 'shp') { if (act.snap) { if (act.snap === 'line') { s.x2 = x; s.y2 = y; } } else { s.x2 = x; s.y2 = y; if (e.shiftKey && !/line|dash|arrow/.test(s.k)) s.y2 = s.y1 + Math.sign(y - s.y1) * Math.abs(x - s.x1); } }
-      else if (s.t === 'hl' && (act.l || T.hlLine || act.snap)) { if (act.l && Math.abs(y - act.y) > .07) { act.l = null; s.w = sizeOf('hl'); s.p = [act.x, act.y, x, y]; } else if (act.l) s.p = [act.x, s.p[1], x, s.p[1]]; else s.p = [s.p[0], s.p[1], x, y]; }
-      else { const k = 1 - T.stab * .083, m = act.sm, nx = m[0] + (x - m[0]) * k, ny = m[1] + (y - m[1]) * k, dd = Math.hypot(nx - m[0], ny - m[1]); if (dd < .0008) continue; act.sm = [nx, ny]; if (s.t === 'pen') { const o = s.p[s.p.length - 1]; s.p.push(nx, ny, o + (prs(g, dd) - o) * .35); } else s.p.push(nx, ny); if (dd > .0016) armHold(); } }
+      if (T.tool === 'er') { wipe(x, y); continue; } if (act.lp) { if (T.tool === 'cap' || T.lasso === 'rect') act.lp = [[act.x, act.y], [x, act.y], [x, y], [act.x, y]]; else act.lp.push([x, y]); continue; } if (act.las) { act.las.p.push([x, y]); continue; } if (act.shp != null) { shapeTo(x, y, e.shiftKey); continue; } if (!s) continue;
+      if (s.t === 'tape') { s.x = Math.min(x, act.x); s.w = Math.abs(x - act.x); } else if (act.snap) { if (act.snap === 'line') straight(s, x, y); }
+      else if (s.t === 'hl' && (act.l || T.hlLine)) { if (act.l && Math.abs(y - act.y) > .07) { act.l = null; s.w = sizeOf('hl'); s.p = [act.x, act.y, x, y]; } else if (act.l) s.p = [act.x, s.p[1], x, s.p[1]]; else s.p = [s.p[0], s.p[1], x, y]; }
+      else { act.now = [x, y]; const k = 1 - T.stab * .083, m = act.sm, nx = m[0] + (x - m[0]) * k, ny = m[1] + (y - m[1]) * k, dd = Math.hypot(nx - m[0], ny - m[1]); if (dd < .0008) continue; act.sm = [nx, ny]; if (s.t === 'pen') { const o = s.p[s.p.length - 1]; s.p.push(nx, ny, o + (prs(g, dd) - o) * .35); } else s.p.push(nx, ny); if (!act.still || Math.hypot(x - act.still[0], y - act.still[1]) * act.R.width > 6) armHold(x, y); } }
     if (act.las) lasSoon(); else liveSoon();
   };
   const trim = s => { if (!T.hook) return; const n = s.t === 'pen' ? 3 : 2, p = s.p, m = p.length / n; if (m < 8) return; const lim = T.hook * .0016, P = k => [p[k * n], p[k * n + 1]]; let len = 0; for (let k = m - 1; k > m - 7 && k > 3; k--) { const a = P(k), b = P(k - 1), c2 = P(k - 3); len += Math.hypot(a[0] - b[0], a[1] - b[1]); if (len > lim) return; const e = P(m - 1), v = [e[0] - b[0], e[1] - b[1]], w = [b[0] - c2[0], b[1] - c2[1]], L2 = Math.hypot(...v) * Math.hypot(...w); if (L2 && (v[0] * w[0] + v[1] * w[1]) / L2 < .35) { s.p = p.slice(0, k * n); return; } } };
@@ -260,8 +292,8 @@ function frame(c, f, kind) {
     if (A.pan) { const go2 = () => { vel *= .94; sc.scrollTop -= vel; if (Math.abs(vel) > .5) vraf = requestAnimationFrame(go2); }; if (Math.abs(vel) > 3) go2(); else vel = 0; return; }
     if (A.mode) { if (L() !== A.before) push(A.before); if (quick && A.hit && A.hit.t === 'eq') { const now2 = performance.now(); if (V.lastEq === A.hit.src && now2 - V.lastT < 450) { const s = V.sel.items[0]; askTex(s.src, v => { const n = V.S[A.i], o = Object.assign({}, s, { src: v }); drop(); edit(A.i, inkOf(A.i).map(q => q === s ? measure(n, o) : q)); }); } V.lastEq = A.hit.src; V.lastT = now2; } return; }
     if (A.las) { A.las.live = false; A.las.end = performance.now(); lasSoon(); return; } if (cancel) return; const s = A.s, i = A.i, t = T.tool, x = A.x, y = A.y;
-    if (t === 'er') { push(A.before); return; }
-    if (s) { if (s.t === 'pen') { const q = A.sm; if (s.p.length > 3) { const z = [(e.clientX - A.R.left) / A.R.width, (e.clientY - A.R.top) / A.R.width]; if (Math.hypot(z[0] - q[0], z[1] - q[1]) > .001 && !quick) s.p.push(z[0], z[1], s.p[s.p.length - 1]); } trim(s); } else if (s.t === 'hl' && Math.hypot(s.p[0] - s.p[s.p.length - 2], s.p[1] - s.p[s.p.length - 1]) < .003) return; else if (s.t === 'tape' && s.w < .008) return; else if (s.t === 'shp') { if (Math.hypot(s.x2 - s.x1, s.y2 - s.y1) < .006) return; if (!/line|dash|arrow/.test(s.k)) { [s.x1, s.x2] = [Math.min(s.x1, s.x2), Math.max(s.x1, s.x2)]; [s.y1, s.y2] = [Math.min(s.y1, s.y2), Math.max(s.y1, s.y2)]; } } edit(i, inkOf(i).concat([s])); return; }
+    if (t === 'er') { push(A.before); return; } if (A.many) { if (A.many.length) edit(i, inkOf(i).concat(A.many)); return; }
+    if (s) { if (A.snap) { /* 이미 반듯해요 */ } else if (s.t === 'pen') { const q = A.sm; if (s.p.length > 3) { const z = [(e.clientX - A.R.left) / A.R.width, (e.clientY - A.R.top) / A.R.width]; if (Math.hypot(z[0] - q[0], z[1] - q[1]) > .001 && !quick) s.p.push(z[0], z[1], s.p[s.p.length - 1]); } trim(s); } else if (s.t === 'hl' && Math.hypot(s.p[0] - s.p[s.p.length - 2], s.p[1] - s.p[s.p.length - 1]) < .003) return; else if (s.t === 'tape' && s.w < .008) return; edit(i, inkOf(i).concat([s])); return; }
     if (A.lp) { const P = A.lp, xs = P.map(p => p[0]), ys = P.map(p => p[1]), b = [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)];
       if (t === 'cap') { if (b[2] - b[0] > .02 && b[3] - b[1] > .02) shot(i, [Math.max(0, b[0]), Math.max(0, b[1]), Math.min(1, b[2]), Math.min(A.q.r, b[3])]); return; }
       if (quick || P.length < 3) { const hit = inkOf(i).filter(k => /img|txt|eq|tape|hw/.test(k.t) ? inside(k, x, y) : dist(flat(k), x, y) < .012).pop(); if (hit) select(i, [hit]); return; }
