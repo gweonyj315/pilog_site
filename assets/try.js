@@ -19,7 +19,7 @@ const I = {
   back: 'M15 5l-7 7 7 7', next: 'M9 5l7 7-7 7', plus: 'M12 5v14M5 12h14', x: 'M6 6l12 12M18 6L6 18', check: 'M5 12.5l4.5 4.5L19 7.5',
   pen: 'M4 20l1-4L16 5l3 3L8 19zM14 7l3 3', hl: 'M4 21h9M6 16l8-10 5 4-8 9H7z', tape: 'M3 9h18v6H3zM8 9v6M16 9v6', er: 'M9 19h11M5 14l8-9 6 5-7 9H8z',
   undo: 'M8 5L4 9l4 4M4 9h10a5 5 0 010 10h-3', full: 'M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5', table: 'M4 5h16v14H4zM4 10h16M4 14.5h16M12 5v14', list: 'M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01',
-  note: 'M6 3h12v18H6zM9 8h6M9 12h6M9 16h3', doc: 'M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7'
+  dirp: 'M3 6a2 2 0 012-2h4l2 2h8a2 2 0 012 2v10a2 2 0 01-2 2H5a2 2 0 01-2-2zM12 10v6M9 13h6', note: 'M6 3h12v18H6zM9 8h6M9 12h6M9 16h3', doc: 'M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7'
 };
 const ico = n => {
   const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
@@ -134,11 +134,28 @@ let openSyl = false, timer = 0, clean = null;
 const go = p => { location.hash = '#/' + p; };
 const crumbs = (...L) => h('nav', { className: 'crumb', 'aria-label': '폴더 위치' }, L.map(([t, p], i) => [i ? h('span', { 'aria-hidden': 'true' }, '›') : null, p == null ? h('span', { 'aria-current': 'page' }, t) : h('a', { href: '#/' + p }, t)]));
 
+/* 폴더 그림: 학기 폴더는 두 장 겹친 남색, 과목은 책, 그 밖은 고른 색 */
+const draw = (cls, box, L, col) => {
+  const NS = 'http://www.w3.org/2000/svg', s = document.createElementNS(NS, 'svg'); s.setAttribute('viewBox', box); s.setAttribute('class', cls); s.setAttribute('aria-hidden', 'true'); if (col) s.style.setProperty('--c', col);
+  for (const [c, d] of L) { const p = document.createElementNS(NS, 'path'); p.setAttribute('class', c); p.setAttribute('d', d); s.append(p); } return s;
+};
+const TAB = 'M2 10a4 4 0 014-4h13l6 6h25a4 4 0 014 4v26H2z', LID = 'M2 20a2 2 0 012-2h48a2 2 0 012 2v24a4 4 0 01-4 4H6a4 4 0 01-4-4z', OFF = d => d.replace(/^M2 (\d+)/, (_, y) => 'M7 ' + (y - 6));
+const semIc = () => draw('fo sem', '1 -1 59 50', [['z', OFF(TAB)], ['z', OFF(LID)], ['y', TAB], ['x', LID]]);
+const dirIc = col => draw('fo', '1 5 54 44', [['y', TAB], ['x', LID]], col);
+const bookIc = col => draw('fo bk', '0 0 56 48', [['w', 'M6 5h46a3 3 0 013 3v36a3 3 0 01-3 3H6z'], ['x', 'M4 2h46a3 3 0 013 3v36a3 3 0 01-3 3H4a3 3 0 01-3-3V5a3 3 0 013-3z'], ['y', 'M4 2h3v42H4a3 3 0 01-3-3V5a3 3 0 013-3z'], ['r', 'M39 2h6v15l-3-3-3 3z'], ['l', 'M14 9h10a2 2 0 010 4H14a2 2 0 010-4zM14 20h24a2 2 0 010 4H14a2 2 0 010-4zM14 34h8a1.500 1.500 0 010 3h-8a1.500 1.500 0 010-3z']], col);
+let treeOn = false;
 function side(cur) {
   return h('nav', { className: 'sb', 'aria-label': '체험판 폴더' },
-    h('div', { className: 'me' }, h('i', {}, '하'), h('b', {}, '하늘')),
-    h('a', { href: '#/', className: 'sf' + (cur === '' ? ' on' : ''), 'aria-current': cur === '' ? 'page' : null }, '2026년 2학기'),
-    courses.map(c => h('a', { href: '#/' + c.id, className: cur === c.id ? 'on' : '', 'aria-current': cur === c.id ? 'page' : null }, h('i', { style: '--c:' + c.c }), c.n)));
+    h('div', { className: 'me' }, h('i', {}, '하'), h('div', {}, h('b', {}, '하늘'), h('small', {}, '필기'))),
+    h('p', { className: 'lb2' }, '이번 학기 · 2026년 2학기'),
+    courses.map(c => h('a', { href: '#/' + c.id, className: cur === c.id ? 'on' : '', 'aria-current': cur === c.id ? 'page' : null }, bookIc(c.c), h('span', {}, c.n), cur === c.id ? h('small', {}, WEEK + '주차') : null)),
+    h('hr'), h('p', { className: 'lb2' }, '폴더'), folderRow(cur));
+}
+function folderRow(cur) {
+  const sub = h('div', { className: 'sub', hidden: !treeOn }, courses.map(c => h('a', { href: '#/' + c.id, tabIndex: 0 }, bookIc(c.c), h('span', {}, c.n), h('small', {}, String(c.files.filter(f => f.k !== 'dir').length)))));
+  const tw = h('button', { type: 'button', className: 'tw', 'aria-label': '2026년 2학기 안의 폴더 보기', 'aria-expanded': String(treeOn), onclick: () => { treeOn = !treeOn; sub.hidden = !treeOn; tw.setAttribute('aria-expanded', String(treeOn)); row.classList.toggle('on', cur === '' || !treeOn); } }, ico('next'));
+  const row = h('div', { className: 'sf' + (cur === '' || !treeOn ? ' on' : '') }, tw, h('a', { href: '#/', 'aria-current': cur === '' ? 'page' : null }, semIc(), h('span', {}, '2026년 2학기'), h('small', {}, String(courses.reduce((n, c) => n + c.files.filter(f => f.k !== 'dir').length, 0)))));
+  return [row, sub];
 }
 
 function semester() {
@@ -173,17 +190,52 @@ function semester() {
 
 const mode = {};
 let scrollKeep = null;
+/* 폴더 안의 파일 줄. up은 들어 있는 폴더예요 */
+function rows(c, up) {
+  const L = c.files.filter(f => (f.up || '') === up).sort((a, b) => (b.k === 'dir') - (a.k === 'dir'));
+  return L.map(f => {
+    if (f.k === 'dir') return h('a', { className: 'fi k-dir', href: '#/' + c.id + '/' + f.id }, dirIc(f.c), h('b', {}, f.n), h('span', { className: 'up' }, '파일 ' + c.files.filter(x => x.up === f.id).length + '개'));
+    const r = f.k === 'note' && !f.blank ? far(c, f) : 0, n = f.k === 'note' ? pagesOf(f) : 0;
+    return h('a', { className: 'fi k-' + f.k, href: '#/' + c.id + '/' + f.id }, ico(f.k), h('b', {}, f.n),
+      f.k === 'doc' ? h('span', { className: 'up' }, '문서') : f.blank ? h('span', { className: 'up' }, '노트') : [h('span', { className: 'br' + (r >= n ? ' full' : '') }, h('i', { style: 'width:' + r / n * 100 + '%' })), h('span', { className: 'up' }, r >= n ? '다 나감' : r ? 'p.' + r + '까지 · ' + n + '쪽' : '아직 · ' + n + '쪽')]);
+  });
+}
+const COLS = ['#c7a04a', '#e5484d', '#ff8a3d', '#2f9e5b', '#00a19a', '#1d5bd8', '#8a3ffc', '#6b6f78'];
+const free = (c, up, n) => { const has = x => c.files.some(f => (f.up || '') === up && f.n === x); let k = n, i = 2; while (has(k)) k = n + ' ' + i++; return k; };
+/* 오른쪽 아래의 더하기 단추: 새 노트, 새 문서, 새 폴더 */
+function adder(c, up, redraw) {
+  const put = f => { f.up = up; c.files.push(f); go(c.id + '/' + f.id); };
+  const act = {
+    note: () => E.newNote(free(c, up, '새 노트 11월 10일'), (n, pages) => put({ id: uid(), k: 'note', n, blank: 1, pages })),
+    doc: () => put({ id: uid(), k: 'doc', n: free(c, up, '새 문서 11월 10일'), blank: 1, html: '<h1>제목</h1><p><br></p>' }),
+    dir: () => newDir(c, up, n => { redraw(); toast('“' + n + '” 폴더를 만들었어요.'); })
+  };
+  const open = on => { box.classList.toggle('open', on); shade.classList.toggle('open', on); main.setAttribute('aria-expanded', String(on)); main.setAttribute('aria-label', on ? '닫기' : '추가하기'); list.inert = !on; };
+  const list = h('div', { className: 'adm' }, [['note', '새 노트', 'note'], ['doc', '새 문서', 'doc'], ['dir', '새 폴더', 'dirp']].map(([k, t, i]) => h('button', { type: 'button', onclick: () => { open(false); act[k](); } }, h('span', {}, t), h('i', {}, ico(i)))));
+  const main = h('button', { type: 'button', className: 'adb', 'aria-label': '추가하기', 'aria-expanded': 'false', onclick: () => open(!box.classList.contains('open')) }, ico('plus')), box = h('div', { className: 'add', onkeydown: e => { if (e.key === 'Escape' && box.classList.contains('open')) { e.stopPropagation(); open(false); main.focus(); } } }, list, main), shade = h('div', { className: 'ads', onclick: () => open(false) });
+  list.inert = true; return [shade, box];
+}
+let toastT = 0;
+function toast(t) { let e = root.querySelector(':scope>.tst'); if (!e) root.append(e = h('div', { className: 'tst', role: 'status' })); setTimeout(() => { e.textContent = t; e.classList.add('on'); }, 30); clearTimeout(toastT); toastT = setTimeout(() => e.classList.remove('on'), 2400); }
+function newDir(c, up, ok) {
+  let col = COLS[0]; const pic = h('div', { className: 'dpv' }), sw = h('div', { className: 'npc dc' }), er = h('p', { className: 'er', role: 'alert' }), nm = h('input', { type: 'text', className: 'wide', placeholder: 'ex) 기출문제', maxLength: 60, autocomplete: 'off', 'aria-label': '폴더 이름', oninput: () => paint() });
+  const paint = () => { pic.replaceChildren(dirIc(col), h('b', {}, nm.value.trim() || '새 폴더')); er.textContent = ''; };
+  const cols = () => sw.replaceChildren(...COLS.concat(COLS.includes(col) ? [] : col).map(k => h('button', { type: 'button', className: k === col ? 'on' : '', style: '--c:' + k, 'aria-label': '색 ' + k, 'aria-pressed': String(k === col), onclick: () => { col = k; cols(); paint(); } })), h('label', { className: 'any', title: '색 팔레트에서 고르기' }, '+', h('input', { type: 'color', value: col, 'aria-label': '색 팔레트에서 고르기', onchange: e => { col = e.target.value; cols(); paint(); } })));
+  const D = dialog('', '새 폴더', h('form', { onsubmit: e => { e.preventDefault(); const n = nm.value.replace(/[\\/:*?"<>|]/g, '').trim(); if (!n || c.files.some(f => (f.up || '') === up && f.n === n)) { er.textContent = n ? '같은 이름이 이미 있어요.' : '폴더 이름을 적어 주세요.'; nm.focus(); return; } D.close(); c.files.push({ id: uid(), k: 'dir', n, c: col, up }); ok(n); } },
+    h('h3', {}, '새 폴더'), pic, h('div', {}, h('span', { className: 'gl' }, '폴더 이름'), nm, er), h('div', {}, h('span', { className: 'gl' }, '폴더 색'), sw), h('div', { className: 'rw' }, h('button', { type: 'button', className: 'b', onclick: () => D.close() }, '취소'), h('button', { type: 'submit', className: 'b pri' }, '만들기'))));
+  cols(); paint(); nm.focus();
+}
+/* 과목 폴더 안의 폴더 */
+function folder(c, d) {
+  const box = h('section', { className: 'pn fl inn' }), up = []; for (let x = d; x; x = c.files.find(f => f.id === x.up)) up.unshift([x.n, x === d ? null : c.id + '/' + x.id]);
+  const list = () => { const L = rows(c, d.id); box.replaceChildren(...L.length ? L : [h('p', { className: 'emp' }, '아직 비어 있어요. 오른쪽 아래의 + 단추로 노트나 폴더를 만들어 보세요.')]); }; list();
+  return [side(c.id), h('div', { className: 'vw' }, h('header', { className: 'dh' }, crumbs(['2026년 2학기', ''], [c.n, c.id], ...up), h('h2', { tabIndex: -1 }, dirIc(d.c), d.n)), box), adder(c, d.id, list)].flat();
+}
+
 function course(c) {
   const files = h('section', { className: 'pn fl' }), left = h('section', { className: 'pn pg' });
   const drawFiles = () => {
-    files.textContent = ''; files.append(h('h3', {}, '강의자료'));
-    for (const f of c.files) {
-      const r = f.k === 'note' && !f.blank ? far(c, f) : 0, n = f.k === 'note' ? pagesOf(f) : 0;
-      files.append(h('a', { className: 'fi k-' + f.k, href: '#/' + c.id + '/' + f.id }, ico(f.k), h('b', {}, f.n),
-        f.k === 'doc' ? h('span', { className: 'up' }, '문서') : f.blank ? h('span', { className: 'up' }, '필기') : [h('span', { className: 'br' + (r >= n ? ' full' : '') }, h('i', { style: 'width:' + r / n * 100 + '%' })), h('span', { className: 'up' }, r >= n ? '다 나감' : r ? 'p.' + r + '까지 · ' + n + '쪽' : '아직 · ' + n + '쪽')]));
-    }
-    const mkf = k => { const n = c.files.filter(f => f.blank && f.k === k).length + 1, put = f => { c.files.push(f); go(c.id + '/' + f.id); }; if (k === 'note') E.newNote('새 필기 ' + n, (name, pages) => put({ id: uid(), k, n: name, blank: 1, pages })); else put({ id: uid(), k, n: '새 문서 ' + n, blank: 1, html: '<h1>제목</h1><p><br></p>' }); };
-    files.append(h('div', { className: 'mkn' }, h('button', { type: 'button', className: 'b', onclick: () => mkf('note') }, ico('plus'), '새 필기'), h('button', { type: 'button', className: 'b', onclick: () => mkf('doc') }, ico('plus'), '새 문서')));
+    files.textContent = ''; files.append(h('h3', {}, '강의자료'), ...rows(c, ''));
   };
   const list = h('div', { className: 'ses' }), box = h('div', { className: 'gb' });
   const drawList = () => {
@@ -230,7 +282,7 @@ function course(c) {
     h('section', { className: 'hero2', style: '--c:' + c.c }, crumbs(['2026년 2학기', ''], [c.n]), h('h2', { tabIndex: -1 }, c.n), h('p', {}, c.cr + '학점 ' + c.k + ' · ' + c.slots.map(s => DN[s[0]] + ' ' + s[1]).join(' · ') + ' · ' + c.room),
       c.exam ? h('p', { className: 'exs' }, c.exam.map(([n, d]) => { const k = Math.round((d - new Date(2026, 10, 10)) / DAY); return h('span', {}, n + ' ' + mdw(d) + (k > 0 ? ' D-' + k : '')); })) : null,
       h('button', { type: 'button', className: 'syb', 'aria-haspopup': 'dialog', onclick: () => syllabus(c) }, h('i', { 'aria-hidden': 'true' }, h('b'), h('b'), h('b'), h('b')), h('span', {}, h('small', {}, '강의계획서'), '눌러서 열기'))),
-    h('div', { className: 'g2 c' }, left, files))];
+    h('div', { className: 'g2 c' }, left, files)), ...adder(c, '', drawFiles)];
 }
 
 /* 강의계획서 */
@@ -306,7 +358,7 @@ function render(user) {
   const a = location.hash.replace(/^#\/?/, '').split('/'), c = byId(a[0] === 'note' || a[0] === 'doc' ? 'os' : a[0]);
   const f = c && (a[0] === 'note' ? cpu : a[0] === 'doc' ? report : c.files.find(x => x.id === a[1])), pg = a[0] === 'note' ? 2 : +a[2];
   E = E || window.tryEdit({ h, ico, I, root, did, dialog, go, uid });
-  if (f) { const v = f.k === 'doc' ? E.doc(c, f) : E.note(c, f, pg); root.replaceChildren(v.el); clean = v.stop; } else root.replaceChildren(...(c ? course(c) : semester()));
+  if (f && f.k === 'dir') root.replaceChildren(...folder(c, f)); else if (f) { const v = f.k === 'doc' ? E.doc(c, f) : E.note(c, f, pg); root.replaceChildren(v.el); clean = v.stop; } else root.replaceChildren(...(c ? course(c) : semester()));
   if (openSyl && c && !f) { openSyl = false; syllabus(c); return; }
   if (user) { const t = root.querySelector('h2'); if (t) t.focus({ preventScroll: true }); }
 }
