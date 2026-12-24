@@ -29,120 +29,71 @@
 <a class="btn" href="./#get">설치 안내</a>
 </nav></header>
 <main id="main">
-<div class="hero sub"><div class="wrap"><h1><span class="mk">학기 폴더</span>와 과목 폴더</h1>
-<p>학기 폴더는 이번 학기를 한 화면에, 과목 폴더는 한 과목을 한 화면에 모아 줘요. 무엇을 할 수 있는지 하나씩 볼게요.</p>
-<nav class="jump" aria-label="이 페이지 차례"><div><a class="h" href="#sem">학기 폴더</a><ul><li><a href="#make">학기 폴더 만들기</a></li><li><a href="#top">지금 학기의 어디쯤인지</a></li><li><a href="#todo">할 일과 메모</a></li><li><a href="#books">과목은 책 한 권씩</a></li></ul></div><div><a class="h" href="#course">과목 폴더</a><ul><li><a href="#syllabus">강의계획서는 맨 위에</a></li><li><a href="#progress">수업마다 진도 한 칸</a></li><li><a href="#write">나간 쪽을 적어 두기</a></li><li><a href="#back">지난 수업으로 돌아가기</a></li><li><a href="#files">강의자료와 나간 만큼</a></li><li><a href="#grade">지금 몇 점인지</a></li><li><a href="#parts">과목마다 다른 평가 방식대로</a></li></ul></div></nav>
+<div class="hero sub"><div class="wrap"><h1><span class="mk">한 학기</span>는 이렇게 정리돼요</h1>
+<ol class="flow"><li><a href="#make"><b>시간표</b><span>듣는 과목을 넣고</span></a></li><li><a href="#sem"><b>학기 폴더</b><span>이번 학기를 한 화면에</span></a></li><li><a href="#course"><b>과목 폴더</b><span>과목 하나를 한 화면에</span></a></li></ol>
 </div></div>
-<section id="sem"><div class="wrap show">
-<div class="two"><h2>학기 폴더: 이번 학기 전체</h2><p class="lead">종강까지 남은 날, 오늘 수업, 할 일, 듣는 과목이 여기에 모여요.</p></div>
-<div class="tab"><img src="assets/img/sem-1000.webp" srcset="assets/img/sem-1000.webp 1000w, assets/img/sem-2000.webp 2000w" sizes="(max-width:900px) 94vw, 1100px" width="2000" height="1250" alt="학기 폴더 화면. 위에 종강까지 남은 날과 주차, 아래에 할 일과 과목 여섯 개가 보여요." loading="lazy"></div>
-<article class="feat" id="make"><div class="ft"><h3>학기 폴더 만들기</h3>
-<p class="lead">시간표 화면에서 ‘이번 학기 폴더 만들기’를 누르고, 폴더로 만들 과목을 골라요.</p>
-<ul class="pts">
-<li><b>과목 폴더까지 한 번에</b><span>고른 과목마다 폴더가 생기고 시간표의 색과 이름, 수업 시간이 그대로 이어져요.</span></li>
-<li><b>과목이 늘어도 다시 한 번</b><span>나중에 과목을 추가했다면 같은 버튼을 다시 눌러요. 이미 있는 폴더는 그대로 두고 없는 것만 만들어요.</span></li>
-<li><b>다른 곳에 있던 과목 폴더도</b><span>따로 만들어 둔 과목 폴더는 안에 든 파일과 함께 학기 폴더 안으로 옮겨요.</span></li>
-</ul></div>
-<figure class="pic"><img src="assets/img/f-make.webp" width="460" height="628" alt="이번 학기 폴더 만들기 창. 학기 폴더 이름과 과목 여섯 개를 고르는 칸이 있어요." loading="lazy"></figure></article>
-<article class="feat wide" id="top"><div class="ft"><h3>지금 학기의 어디쯤인지</h3>
-<p class="lead">학기 폴더를 열면 맨 위에 종강까지 남은 날과 오늘 수업이 보여요.</p>
-<ul class="pts">
-<li><b>종강 D-day</b><span>날짜와 함께 남은 시간, 분, 초가 흘러가요. 개강 전에는 개강까지 남은 날을 세요.</span></li>
-<li><b>16주 막대</b><span>이번 주가 몇 주차인지, 중간과 기말까지 얼마나 남았는지 막대에서 바로 보여요.</span></li>
-<li><b>오늘 수업</b><span>오늘 듣는 과목이 시간 순서로 나와요. 누르면 그 과목 폴더가 열려요.</span></li>
-<li><b>학기 평점과 학점</b><span>과목에 최종 성적을 적으면 이 학기 평점이 채워져요. 누르면 성적 관리로 가요.</span></li>
-</ul></div>
-<figure class="pic"><img src="assets/img/f-semtop.webp" width="936" height="270" alt="학기 폴더 맨 위 블록. 종강까지 40일, 11주차 막대, 오늘 수업 두 개, 16학점 6과목이 보여요." loading="lazy"></figure></article>
-<article class="feat" id="todo"><div class="ft"><h3>할 일과 메모</h3>
-<p class="lead">과목 하나에 묶이지 않는 학기 전체의 일을 적어 두는 곳이에요.</p>
-<ul class="pts">
-<li><b>To-Do List</b><span>적고 엔터를 누르면 추가돼요. 끝낸 일을 체크하면 줄이 그어지고 아래로 내려가요.</span></li>
-<li><b>고치고 옮기기</b><span>⋯ 메뉴에서 고치거나 지우고, 다른 학기 폴더로 옮길 수도 있어요.</span></li>
-<li><b>Memo</b><span>장학금 신청일처럼 잊기 쉬운 것을 적어요. 저장 버튼 없이 저절로 저장돼요.</span></li>
-</ul></div>
-<figure class="pic"><img src="assets/img/f-panels.webp" width="336" height="596" alt="학기 폴더의 To-Do List와 Memo 칸." loading="lazy"></figure></article>
-<article class="feat" id="books"><div class="ft"><h3>과목은 책 한 권씩</h3>
-<p class="lead">과목 폴더는 시간표에서 고른 색의 책으로 꽂혀 있어요.</p>
-<ul class="pts">
-<li><b>표지에서 바로 구분</b><span>전공인지 교양인지, 몇 학점인지 표지에 적혀 있어요.</span></li>
-<li><b>다른 폴더와 노트도 함께</b><span>동아리 자료나 기타 노트처럼 과목이 아닌 것도 학기 폴더 안에 둘 수 있어요.</span></li>
-</ul></div>
-<figure class="pic"><img src="assets/img/f-books.webp" width="548" height="370" alt="색이 다른 책 모양의 과목 폴더 여섯 개. 표지에 전공이나 교양, 학점이 적혀 있어요." loading="lazy"></figure></article>
+<section id="sem"><div class="wrap"><h2>학기 폴더</h2>
+<div class="map"><div class="anat"><img src="assets/img/a-sem-1000.webp" srcset="assets/img/a-sem-1000.webp 1010w, assets/img/a-sem-2000.webp 2020w" sizes="(max-width:900px) 92vw, 720px" width="2020" height="1500" alt="학기 폴더 화면. 위에 종강까지 남은 날과 주차, 아래에 할 일과 과목 여섯 개가 보여요."><div aria-hidden="true"><i style="left:34.4%;top:19.1%">1</i><i style="left:68.3%;top:23.4%">2</i><i style="left:41.7%;top:34.3%">3</i><i style="left:75.0%;top:4.3%">4</i><i style="left:36.8%;top:42.0%">5</i><i style="left:89.5%;top:41.8%">6</i></div></div>
+<ol class="key">
+<li><i>1</i><div><b>종강까지 며칠</b><span>초 단위로 흘러가요</span></div></li>
+<li><i>2</i><div><b>지금 몇 주차</b><span>중간·기말 위치도 함께</span></div></li>
+<li><i>3</i><div><b>오늘 수업</b><span>누르면 과목 폴더로</span></div></li>
+<li><i>4</i><div><b>평점과 학점</b><span>최종 성적으로 계산</span></div></li>
+<li><i>5</i><div><b>할 일과 메모</b><span>학기 전체의 일</span></div></li>
+<li><i>6</i><div><b>과목 책</b><span>누르면 과목 폴더로</span></div></li>
+</ol></div>
+<div class="cards"><article class="fc" id="make"><figure><img src="assets/img/f-make.webp" width="460" height="628" alt="이번 학기 폴더 만들기 창. 학기 폴더 이름과 과목 여섯 개를 고르는 칸이 있어요." loading="lazy"></figure>
+<h3>버튼 한 번으로 만들기</h3><p>과목을 고르면 폴더가 한꺼번에 생겨요.</p>
+<details><summary>자세히<span class="vh">: 버튼 한 번으로 만들기</span></summary><ul><li><b>과목 폴더까지 한 번에</b><span>고른 과목마다 폴더가 생기고 시간표의 색과 이름, 수업 시간이 그대로 이어져요.</span></li><li><b>과목이 늘어도 다시 한 번</b><span>나중에 과목을 추가했다면 같은 버튼을 다시 눌러요. 이미 있는 폴더는 그대로 두고 없는 것만 만들어요.</span></li><li><b>다른 곳에 있던 과목 폴더도</b><span>따로 만들어 둔 과목 폴더는 안에 든 파일과 함께 학기 폴더 안으로 옮겨요.</span></li></ul></details></article>
+<article class="fc" id="todo"><figure><img src="assets/img/f-panels.webp" width="336" height="596" alt="학기 폴더의 To-Do List와 Memo 칸." loading="lazy"></figure>
+<h3>끝낸 일은 아래로</h3><p>체크하고, 고치고, 다른 학기로 옮겨요.</p>
+<details><summary>자세히<span class="vh">: 끝낸 일은 아래로</span></summary><ul><li><b>To-Do List</b><span>적고 엔터를 누르면 추가돼요. 끝낸 일을 체크하면 줄이 그어지고 아래로 내려가요.</span></li><li><b>고치고 옮기기</b><span>⋯ 메뉴에서 고치거나 지우고, 다른 학기 폴더로 옮길 수도 있어요.</span></li><li><b>Memo</b><span>장학금 신청일처럼 잊기 쉬운 것을 적어요. 저장 버튼 없이 저절로 저장돼요.</span></li></ul></details></article>
+<article class="fc" id="books"><figure><img src="assets/img/f-books.webp" width="548" height="370" alt="색이 다른 책 모양의 과목 폴더 여섯 개. 표지에 전공이나 교양, 학점이 적혀 있어요." loading="lazy"></figure>
+<h3>시간표 색 그대로</h3><p>전공·교양과 학점이 표지에 보여요.</p>
+<details><summary>자세히<span class="vh">: 시간표 색 그대로</span></summary><ul><li><b>표지에서 바로 구분</b><span>전공인지 교양인지, 몇 학점인지 표지에 적혀 있어요.</span></li><li><b>다른 폴더와 노트도 함께</b><span>동아리 자료나 기타 노트처럼 과목이 아닌 것도 학기 폴더 안에 둘 수 있어요.</span></li></ul></details></article>
+</div>
 </div></section>
-<section id="course"><div class="wrap show">
-<div class="two"><h2>과목 폴더: 과목 하나의 모든 것</h2><p class="lead">강의계획서, 매 수업의 진도, 강의 자료, 성적을 폴더 하나에서 봐요.</p></div>
-<div class="tab"><img src="assets/img/course-1000.webp" srcset="assets/img/course-1000.webp 1000w, assets/img/course-2000.webp 2000w" sizes="(max-width:900px) 94vw, 1100px" width="2000" height="1250" alt="운영체제 과목 폴더. 위에 과목 정보와 강의계획서, 왼쪽에 진도, 오른쪽에 강의 자료가 보여요." loading="lazy"></div>
-<article class="feat" id="syllabus"><div class="ft"><h3>강의계획서는 맨 위에</h3>
-<p class="lead">과목 이름과 수업 시간, 강의실 옆에 강의계획서 자리가 있어요. PDF를 넣어 두면 언제든 눌러서 봐요.</p>
-<ul class="pts">
-<li><b>성적 비율 읽기</b><span>강의계획서의 글자에서 중간, 기말, 과제, 출석 비율을 찾아 성적 칸에 넣어요.</span></li>
-<li><b>시험 날짜는 캘린더로</b><span>날짜가 적혀 있으면 그대로, 몇 주차인지만 있으면 개강일로 날짜를 셈해요.</span></li>
-<li><b>넣기 전에 확인</b><span>찾은 내용을 먼저 보여 줘요. 틀린 곳을 고치고 필요한 것만 골라 넣어요.</span></li>
-</ul></div>
-<figure class="pic"><img src="assets/img/f-read.webp" width="480" height="683" alt="강의계획서에서 찾은 내용 창. 성적 반영 비율 네 개와 중간고사, 기말고사 날짜가 채워져 있어요." loading="lazy"></figure></article>
-<article class="feat" id="progress"><div class="ft"><h3>수업마다 진도 한 칸</h3>
-<p class="lead">개강일과 시간표만 있으면 15주 동안의 수업 칸이 날짜별로 생겨요.</p>
-<ul class="pts">
-<li><b>오늘 자리부터</b><span>과목 폴더를 열면 이번 주로 가고, 오늘 수업에 테두리가 보여요.</span></li>
-<li><b>휴강과 결석</b><span>표시해 두면 칸에 바로 보여요. 결석은 출석 점수에도 반영돼요.</span></li>
-<li><b>보강·추가 수업</b><span>시간표에 없는 수업은 날짜와 시간을 정해서 끼워 넣어요.</span></li>
-<li><b>녹음한 날</b><span>그날 녹음이 있으면 빨간 마이크가 붙어요.</span></li>
-</ul></div>
-<figure class="pic cut"><img src="assets/img/f-prog.webp" width="336" height="690" alt="진도 목록. 주차별 수업마다 나간 쪽이 적혀 있고 휴강, 결석, 보강, 녹음 표시가 있어요." loading="lazy"></figure></article>
-<article class="feat" id="write"><div class="ft"><h3>나간 쪽을 적어 두기</h3>
-<p class="lead">수업 칸을 누르고 ‘진도 적기’를 열어 강의 자료와 쪽을 골라요.</p>
-<ul class="pts">
-<li><b>다음 쪽부터 이어서</b><span>지난 수업에서 멈춘 자료와 그다음 쪽이 미리 채워져 있어요.</span></li>
-<li><b>자료 여러 개</b><span>한 수업에서 두세 자료를 나갔다면 자료를 더해서 각각 적어요.</span></li>
-<li><b>녹음과 메모</b><span>그날 들을 녹음을 고르고, 시험에 나온다고 하신 말씀 같은 것을 적어요.</span></li>
-</ul></div>
-<figure class="pic"><img src="assets/img/f-edit.webp" width="480" height="707" alt="진도 적기 창. 5장 CPU 스케줄링 15쪽부터 시작하도록 채워져 있고 녹음과 메모 칸이 있어요." loading="lazy"></figure></article>
-<article class="feat" id="back"><div class="ft"><h3>지난 수업으로 돌아가기</h3>
-<p class="lead">시험 기간에는 날짜를 눌러 그날 배운 곳을 다시 펼쳐요.</p>
-<ul class="pts">
-<li><b>그 쪽에서 열기</b><span>‘열기’를 누르면 강의 자료가 그날 시작한 쪽에서 열려요.</span></li>
-<li><b>그날 녹음 듣기</b><span>같은 창에서 녹음을 바로 틀어요.</span></li>
-</ul></div>
-<figure class="pic"><img src="assets/img/f-pop.webp" width="340" height="336" alt="11월 5일 수업 창. 나간 자료 두 개와 열기 버튼, 메모, 녹음이 보여요." loading="lazy"></figure></article>
-<article class="feat wide" id="files"><div class="ft"><h3>강의자료와 나간 만큼</h3>
-<p class="lead">과목 폴더에 넣은 PDF마다 어디까지 배웠는지 막대로 보여요.</p>
-<ul class="pts">
-<li><b>남은 양이 한눈에</b><span>적어 둔 진도로 ‘p.14까지 · 24쪽’처럼 알려 줘요. 끝까지 나간 자료는 ‘다 나감’으로 바뀌어요.</span></li>
-<li><b>폴더와 문서도 같은 자리에</b><span>기출문제 폴더와 과제 문서도 같은 목록에서 열어요.</span></li>
-</ul></div>
-<figure class="pic cut"><img src="assets/img/f-files.webp" width="579" height="390" alt="강의자료 목록. 기출문제 폴더, 보고서 문서, PDF 네 개와 각각 나간 만큼의 막대가 보여요." loading="lazy"></figure></article>
-<article class="feat" id="grade"><div class="ft"><h3>지금 몇 점인지</h3>
-<p class="lead">받은 점수를 비율대로 더해 지금까지의 점수를 계산해요.</p>
-<ul class="pts">
-<li><b>이 흐름이면 몇 점</b><span>남은 시험도 비슷하게 본다면 몇 점이 될지, 예상 학점과 함께 보여요.</span></li>
-<li><b>기말에서 필요한 점수</b><span>총점 70, 80, 90점이 되려면 남은 시험에서 몇 점을 받아야 하는지 알려 줘요.</span></li>
-<li><b>대략의 위치</b><span>반 평균을 적으면 상위 몇 %쯤인지 추정해요. 추정이라 실제 등수와는 다를 수 있어요.</span></li>
-</ul></div>
-<figure class="pic"><img src="assets/img/f-grade.webp" width="336" height="772" alt="성적 화면. 지금까지 57.4점, 이 흐름이면 88.3점, 기말고사에서 필요한 점수가 보여요." loading="lazy"></figure></article>
-<article class="feat" id="parts"><div class="ft"><h3>과목마다 다른 평가 방식대로</h3>
-<p class="lead">수업마다 다른 평가 항목과 비율을 그대로 옮겨 적어요.</p>
-<ul class="pts">
-<li><b>항목과 비율</b><span>중간, 기말, 과제, 출석에 발표나 퀴즈도 더할 수 있어요. 비율이 100%가 아니면 알려 줘요.</span></li>
-<li><b>하위 항목</b><span>과제 1, 과제 2처럼 나누어 적으면 합쳐서 계산해요.</span></li>
-<li><b>출석은 자동</b><span>진도에서 결석을 표시하면 한 번에 1점씩 빼요. 몇 점을 뺄지는 바꿀 수 있어요.</span></li>
-</ul></div>
-<figure class="pic cut"><img src="assets/img/f-gedit.webp" width="336" height="850" alt="성적 편집 화면. 중간고사, 기말고사, 과제의 비율과 점수, 하위 항목을 적는 칸이 있어요." loading="lazy"></figure></article>
+<section id="course"><div class="wrap"><h2>과목 폴더</h2>
+<div class="map"><div class="anat"><img src="assets/img/a-course-1000.webp" srcset="assets/img/a-course-1000.webp 1010w, assets/img/a-course-2000.webp 2020w" sizes="(max-width:900px) 92vw, 720px" width="2020" height="1500" alt="운영체제 과목 폴더. 위에 과목 정보와 강의계획서, 왼쪽에 진도, 오른쪽에 강의 자료가 보여요."><div aria-hidden="true"><i style="left:43.7%;top:17.9%">1</i><i style="left:66.1%;top:6.6%">2</i><i style="left:5.3%;top:26.2%">3</i><i style="left:35.2%;top:26.2%">4</i><i style="left:35.7%;top:46.0%">5</i><i style="left:80.8%;top:71.2%">6</i></div></div>
+<ol class="key">
+<li><i>1</i><div><b>수업 정보</b><span>시간, 강의실, 학점</span></div></li>
+<li><i>2</i><div><b>강의계획서</b><span>눌러서 바로 보기</span></div></li>
+<li><i>3</i><div><b>진도</b><span>수업마다 한 칸</span></div></li>
+<li><i>4</i><div><b>성적</b><span>지금까지 몇 점인지</span></div></li>
+<li><i>5</i><div><b>오늘 수업</b><span>열면 이번 주부터</span></div></li>
+<li><i>6</i><div><b>나간 만큼</b><span>자료마다 막대로</span></div></li>
+</ol></div>
+<div class="cards two2"><article class="fc big" id="progress"><figure><img src="assets/img/f-prog.webp" width="336" height="690" alt="진도 목록. 주차별 수업마다 나간 쪽이 적혀 있고 휴강, 결석, 보강, 녹음 표시가 있어요." loading="lazy"></figure>
+<h3>어디까지 배웠는지</h3><p>15주 수업 칸이 저절로 생겨요.</p><ul class="tags" aria-label="진도 칸에 붙는 표시"><li class="o">휴강</li><li class="a">결석</li><li class="x">보강</li><li class="r">녹음</li></ul>
+<details><summary>자세히<span class="vh">: 어디까지 배웠는지</span></summary><ul><li><b>오늘 자리부터</b><span>과목 폴더를 열면 이번 주로 가고, 오늘 수업에 테두리가 보여요.</span></li><li><b>휴강과 결석</b><span>표시해 두면 칸에 바로 보여요. 결석은 출석 점수에도 반영돼요.</span></li><li><b>보강·추가 수업</b><span>시간표에 없는 수업은 날짜와 시간을 정해서 끼워 넣어요.</span></li><li><b>녹음한 날</b><span>그날 녹음이 있으면 빨간 마이크가 붙어요.</span></li></ul></details></article>
+<article class="fc big" id="grade"><figure><img src="assets/img/f-grade.webp" width="320" height="556" alt="성적 화면. 지금까지 57.4점, 이 흐름이면 88.3점, 기말고사에서 필요한 점수가 보여요." loading="lazy"></figure>
+<h3>기말에 몇 점이 필요한지</h3><p>지금 점수와 예상 점수를 같이 보여 줘요.</p>
+<details><summary>자세히<span class="vh">: 기말에 몇 점이 필요한지</span></summary><ul><li><b>이 흐름이면 몇 점</b><span>남은 시험도 비슷하게 본다면 몇 점이 될지, 예상 학점과 함께 보여요.</span></li><li><b>기말에서 필요한 점수</b><span>총점 70, 80, 90점이 되려면 남은 시험에서 몇 점을 받아야 하는지 알려 줘요.</span></li><li><b>대략의 위치</b><span>반 평균을 적으면 상위 몇 %쯤인지 추정해요. 추정이라 실제 등수와는 다를 수 있어요.</span></li><li><b>항목과 비율</b><span>중간, 기말, 과제, 출석에 발표나 퀴즈도 더할 수 있어요. 비율이 100%가 아니면 알려 줘요.</span></li><li><b>하위 항목</b><span>과제 1, 과제 2처럼 나누어 적으면 합쳐서 계산해요.</span></li><li><b>출석은 자동</b><span>진도에서 결석을 표시하면 한 번에 1점씩 빼요. 몇 점을 뺄지는 바꿀 수 있어요.</span></li></ul></details></article>
+</div>
+<div class="cards"><article class="fc" id="syllabus"><figure><img src="assets/img/f-read.webp" width="480" height="683" alt="강의계획서에서 찾은 내용 창. 성적 반영 비율 네 개와 중간고사, 기말고사 날짜가 채워져 있어요." loading="lazy"></figure>
+<h3>강의계획서를 읽어서</h3><p>성적 비율과 시험 날짜를 채워요.</p>
+<details><summary>자세히<span class="vh">: 강의계획서를 읽어서</span></summary><ul><li><b>성적 비율 읽기</b><span>강의계획서의 글자에서 중간, 기말, 과제, 출석 비율을 찾아 성적 칸에 넣어요.</span></li><li><b>시험 날짜는 캘린더로</b><span>날짜가 적혀 있으면 그대로, 몇 주차인지만 있으면 개강일로 날짜를 셈해요.</span></li><li><b>넣기 전에 확인</b><span>찾은 내용을 먼저 보여 줘요. 틀린 곳을 고치고 필요한 것만 골라 넣어요.</span></li></ul></details></article>
+<article class="fc" id="write"><figure><img src="assets/img/f-edit.webp" width="480" height="707" alt="진도 적기 창. 5장 CPU 스케줄링 15쪽부터 시작하도록 채워져 있고 녹음과 메모 칸이 있어요." loading="lazy"></figure>
+<h3>다음 쪽부터 이어서</h3><p>지난번에 멈춘 곳이 미리 채워져요.</p>
+<details><summary>자세히<span class="vh">: 다음 쪽부터 이어서</span></summary><ul><li><b>다음 쪽부터 이어서</b><span>지난 수업에서 멈춘 자료와 그다음 쪽이 미리 채워져 있어요.</span></li><li><b>자료 여러 개</b><span>한 수업에서 두세 자료를 나갔다면 자료를 더해서 각각 적어요.</span></li><li><b>녹음과 메모</b><span>그날 들을 녹음을 고르고, 시험에 나온다고 하신 말씀 같은 것을 적어요.</span></li></ul></details></article>
+<article class="fc" id="back"><figure><img src="assets/img/f-pop.webp" width="340" height="336" alt="11월 5일 수업 창. 나간 자료 두 개와 열기 버튼, 메모, 녹음이 보여요." loading="lazy"></figure>
+<h3>그날 수업으로</h3><p>그 쪽을 열고 녹음을 다시 들어요.</p>
+<details><summary>자세히<span class="vh">: 그날 수업으로</span></summary><ul><li><b>그 쪽에서 열기</b><span>‘열기’를 누르면 강의 자료가 그날 시작한 쪽에서 열려요.</span></li><li><b>그날 녹음 듣기</b><span>같은 창에서 녹음을 바로 틀어요.</span></li></ul></details></article>
+</div>
 </div></section>
 <section id="devices"><div class="wrap side">
 <div class="one"><div class="ph"><img src="assets/img/phone-progress.webp" width="640" height="1385" alt="휴대폰의 진도 적기 화면. 수업함, 결석, 휴강을 고르고 나간 자료와 쪽을 적어요." loading="lazy"></div></div>
-<div><h2>진도는 휴대폰에서도 적어요</h2>
-<p class="lead">수업이 끝나고 걸어가면서 적으면 태블릿과 PC의 과목 폴더에도 나타나요.</p>
-<ul class="pts">
-<li><b>휴대폰</b><span>나간 쪽, 결석과 휴강, 보강, 메모를 적어요.</span></li>
-<li><b>태블릿과 PC</b><span>폴더를 만들고, 강의 자료를 열고, 강의계획서를 읽어 와요.</span></li>
-</ul></div></div></section>
+<div><h2>진도는 휴대폰에서도</h2>
+<table class="dev"><thead><tr><th scope="col"><span class="vh">할 수 있는 일</span></th><th scope="col">휴대폰</th><th scope="col">태블릿·PC</th></tr></thead><tbody>
+<tr><th scope="row">진도와 메모 적기</th><td><svg viewBox="0 0 24 24" role="img" aria-label="돼요"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td><td><svg viewBox="0 0 24 24" role="img" aria-label="돼요"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td></tr><tr><th scope="row">휴강·결석·보강</th><td><svg viewBox="0 0 24 24" role="img" aria-label="돼요"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td><td><svg viewBox="0 0 24 24" role="img" aria-label="돼요"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td></tr><tr><th scope="row">폴더 만들기</th><td><span class="no" role="img" aria-label="안 돼요"></span></td><td><svg viewBox="0 0 24 24" role="img" aria-label="돼요"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td></tr><tr><th scope="row">강의 자료 열기</th><td><span class="no" role="img" aria-label="안 돼요"></span></td><td><svg viewBox="0 0 24 24" role="img" aria-label="돼요"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td></tr><tr><th scope="row">강의계획서 읽기</th><td><span class="no" role="img" aria-label="안 돼요"></span></td><td><svg viewBox="0 0 24 24" role="img" aria-label="돼요"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td></tr>
+</tbody></table></div></div></section>
 <section id="tips"><div class="wrap faq"><h2>알아 두면 좋아요</h2><div>
 <details><summary>시간표를 넣으면 폴더가 저절로 생기나요?</summary><p>아니요. 시간표 화면에서 ‘이번 학기 폴더 만들기’를 한 번 눌러야 만들어져요.</p></details>
 <details><summary>진도 칸이나 D-day가 안 보여요</summary><p>개강일이 있어야 주차를 셀 수 있어요. 시간표에서 개강일을 정하면 나타나요. 수업 시간이 없는 과목은 진도 칸이 생기지 않아요.</p></details>
 <details><summary>폴더 이름을 바꾸거나 옮기면 기록이 사라지나요?</summary><p>필로그 안에서 바꾸면 진도와 성적, 강의계획서 연결이 그대로 따라가요.</p></details>
 <details><summary>강의계획서를 읽지 못해요</summary><p>종이를 스캔했거나 사진으로 만든 PDF에는 글자 정보가 없어서 읽을 수 없어요. 비율과 시험 날짜를 직접 적어 주세요.</p></details>
 </div></div></section>
-<div class="wrap get"><div><h2>필로그의 다른 기능</h2><p class="lead">PDF 필기, 녹음, 문서 노트는 첫 화면에서 볼 수 있어요.</p></div><div class="cta"><a class="btn" href="./#ink">기능 보기</a><a class="btn q" href="./#get">설치 안내</a></div></div>
+<div class="wrap get"><div><h2>필로그의 다른 기능</h2><p class="lead">PDF 필기, 녹음, 문서 노트도 있어요.</p></div><div class="cta"><a class="btn" href="./#ink">기능 보기</a><a class="btn q" href="./#get">설치 안내</a></div></div>
 </main>
 <footer><div class="wrap">
 <a href="privacy.html">개인정보처리방침</a>
