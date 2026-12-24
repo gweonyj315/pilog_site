@@ -1,6 +1,6 @@
 /* 체험판. 앱 화면처럼 밝은 색으로만 보여요. */
 .try{padding:44px 0 90px}
-.try h1{font-size:clamp(32px,4.6vw,52px)}.try .sub{margin-top:12px;color:var(--sub);max-width:42em}
+.try h1{font-size:clamp(32px,4.6vw,52px)}.try .sub{margin-top:12px;padding:0;color:var(--sub);max-width:42em}
 .dos{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:28px 0 20px}
 .dos a{display:flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;text-decoration:none;color:var(--ink);font-weight:650;font-size:16px;line-height:1.35;height:100%}
 .dos a:hover{border-color:var(--pri)}

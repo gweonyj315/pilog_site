@@ -17,13 +17,15 @@
 <meta name="theme-color" content="#12151b" media="(prefers-color-scheme:dark)">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="nav"><nav class="wrap" aria-label="주 메뉴">
-<a class="logo" href="./"><svg viewBox="18 18 72 72" aria-hidden="true"><rect width="108" height="108" fill="#2F5BD3"/><rect x="34" y="28" width="38" height="50" rx="6" fill="#fff"/><path d="M54 50C60.5 48 61 40 56 37.5C52 35.5 46 36 45.5 41C45 50 45 60 46 65C47 68 52 68.5 57 67" fill="none" stroke="#2F5BD3" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(57 67) rotate(-45)"><path d="M0 0L7-4.5V4.5z" fill="#F3D9A4"/><path d="M0 0L2.6-1.7V1.7z" fill="#1D1F24"/><rect x="7" y="-4.5" width="19" height="9" fill="#FFC83D"/><rect x="26" y="-4.5" width="4.5" height="9" rx="1.2" fill="#1D1F24"/></g></svg>필로그</a>
-<a class="l" href="./#ink">기능</a>
-<a class="l" href="folders.html">학기·과목 폴더</a>
+<a class="logo" href="./"><svg viewBox="18 18 72 72" aria-hidden="true"><rect width="108" height="108" fill="#2F5BD3"/><rect x="34" y="28" width="38" height="50" rx="6" fill="#fff"/><path d="M54 50C60.5 48 61 40 56 37.5C52 35.5 46 36 45.5 41C45 50 45 60 46 65C47 68 52 68.5 57 67" fill="none" stroke="#2F5BD3" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(57 67) rotate(-45)"><path d="M0 0L7-4.5V4.5z" fill="#F3D9A4"/><path d="M0 0L2.6-1.7V1.7z" fill="#1D1F24"/><rect x="7" y="-4.5" width="19" height="9" fill="#FFC83D"/><rect x="26" y="-4.5" width="4.5" height="9" rx="1.2" fill="#1D1F24"/></g></svg><span>필로그</span></a>
+<div class="devs" role="group" aria-label="어느 기기의 필로그를 볼까요"><button type="button" value="tablet" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M10.5 16.2h3"/></svg>태블릿</button><button type="button" value="phone" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 18.2h2"/></svg>핸드폰</button></div>
+<a class="l" href="./#tools">기능</a>
+<a class="l" href="folders.html"><span class="v-t">학기·과목 폴더</span><span class="v-p">화면 둘러보기</span></a>
 <a class="l" href="try.html">체험하기</a>
 <a class="l" href="./#plans">요금</a>
 <a class="l" href="support.html">도움말</a>
@@ -47,6 +49,7 @@
 <li>PDF, 필기, 문서 노트, 사진, 녹음과 변환한 글은 사용자의 기기에 저장돼요. 구글 드라이브를 연결했다면 사용자 본인의 드라이브에도 저장돼요. 필로그 서버에는 올리지 않아요.</li>
 <li>시간표, 과제, 진도, 성적을 간추린 <code>pilog-summary.md</code> 파일을 노트 폴더에 만들어요. 드라이브를 연결했다면 드라이브의 ‘필로그’ 폴더에도 같이 저장돼요.</li>
 <li>녹음을 글로 바꾸기, 요약, 손글씨 인식, 시간표 캡처 읽기는 기기 안에서 처리해요.</li>
+<li>이 홈페이지는 쿠키를 쓰지 않아요. 위쪽에서 고른 태블릿·핸드폰 값만 브라우저에 저장하고, 어디에도 보내지 않아요.</li>
 </ul>
 
 <h2 id="s3">3. 구글 사용자 데이터</h2>
@@ -103,13 +106,14 @@
 
 <h2 id="s11">11. 방침의 변경</h2>
 <p>이 방침이 바뀌면 이 페이지에 알려요.</p>
-<ul><li>2026년 12월 24일: 기기 목록의 구글 이메일, 요금제, 위치, 외부 서비스 항목을 자세히 적었어요.</li><li>2026년 12월 21일: 처음 만들었어요.</li></ul>
+<ul><li>2026년 12월 24일: 기기 목록의 구글 이메일, 요금제, 위치, 외부 서비스 항목을 자세히 적고, 홈페이지가 브라우저에 저장하는 값을 더했어요.</li><li>2026년 12월 21일: 처음 만들었어요.</li></ul>
 
 <h2 id="s12">Privacy Policy (English summary)</h2>
 <div lang="en">
 <p>Pilog stores your account (email, name, hashed password), semester data (timetable, courses, progress, grades, tasks, memos), app settings, device list and plan status on Supabase, with the database in Seoul, South Korea. If you connect Google Drive, the connected Google account's email address is shown in, and stored with, your device list. Notes, PDFs, handwriting, photos and recordings stay on your devices and, if connected, in your own Google Drive.</p>
 <p>Pilog requests only the Google Drive <code>drive.file</code> scope. It creates a “필로그” (Pilog) folder and accesses only files it created, to keep notes in sync between your devices. Google user data is not sold, used for advertising, used to train AI models, or shared with others. OAuth tokens are stored only on your device. Pilog's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
-<p>Transcription, summaries and handwriting recognition run on the device. Google ML Kit may send device, app and performance diagnostics to Google. The optional restaurant roulette sends approximate coordinates or a place name to Kakao for search and does not store them on our servers. You can delete synced data in the app, disconnect Drive in the app or at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>, and <a href="delete-account.html">request account deletion</a>.</p></div>
+<p>Transcription, summaries and handwriting recognition run on the device. Google ML Kit may send device, app and performance diagnostics to Google. The optional restaurant roulette sends approximate coordinates or a place name to Kakao for search and does not store them on our servers. You can delete synced data in the app, disconnect Drive in the app or at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>, and <a href="delete-account.html">request account deletion</a>.</p>
+<p>This website uses no cookies. It keeps only your tablet/phone view choice in your browser and never sends it.</p></div>
 </article></main>
 <footer><div class="wrap">
 <a href="privacy.html">개인정보처리방침</a>
@@ -119,6 +123,5 @@
 <a href="support.html">도움말·문의</a>
 <span class="cp">© 2026 필로그</span>
 </div></footer>
-<script>const n=document.querySelector('.nav'),s=()=>n.classList.toggle('stuck',scrollY>8);addEventListener('scroll',s,{passive:true});s();</script>
 </body>
 </html>
