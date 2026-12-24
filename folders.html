@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ko">
+<html lang="ko" data-pt="핸드폰 필로그 화면 둘러보기">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -17,19 +17,22 @@
 <meta name="theme-color" content="#12151b" media="(prefers-color-scheme:dark)">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">본문으로 건너뛰기</a>
 <header class="nav"><nav class="wrap" aria-label="주 메뉴">
-<a class="logo" href="./"><svg viewBox="18 18 72 72" aria-hidden="true"><rect width="108" height="108" fill="#2F5BD3"/><rect x="34" y="28" width="38" height="50" rx="6" fill="#fff"/><path d="M54 50C60.5 48 61 40 56 37.5C52 35.5 46 36 45.5 41C45 50 45 60 46 65C47 68 52 68.5 57 67" fill="none" stroke="#2F5BD3" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(57 67) rotate(-45)"><path d="M0 0L7-4.5V4.5z" fill="#F3D9A4"/><path d="M0 0L2.6-1.7V1.7z" fill="#1D1F24"/><rect x="7" y="-4.5" width="19" height="9" fill="#FFC83D"/><rect x="26" y="-4.5" width="4.5" height="9" rx="1.2" fill="#1D1F24"/></g></svg>필로그</a>
-<a class="l" href="./#ink">기능</a>
-<a class="l" href="folders.html">학기·과목 폴더</a>
+<a class="logo" href="./"><svg viewBox="18 18 72 72" aria-hidden="true"><rect width="108" height="108" fill="#2F5BD3"/><rect x="34" y="28" width="38" height="50" rx="6" fill="#fff"/><path d="M54 50C60.5 48 61 40 56 37.5C52 35.5 46 36 45.5 41C45 50 45 60 46 65C47 68 52 68.5 57 67" fill="none" stroke="#2F5BD3" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(57 67) rotate(-45)"><path d="M0 0L7-4.5V4.5z" fill="#F3D9A4"/><path d="M0 0L2.6-1.7V1.7z" fill="#1D1F24"/><rect x="7" y="-4.5" width="19" height="9" fill="#FFC83D"/><rect x="26" y="-4.5" width="4.5" height="9" rx="1.2" fill="#1D1F24"/></g></svg><span>필로그</span></a>
+<div class="devs" role="group" aria-label="어느 기기의 필로그를 볼까요"><button type="button" value="tablet" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M10.5 16.2h3"/></svg>태블릿</button><button type="button" value="phone" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 18.2h2"/></svg>핸드폰</button></div>
+<a class="l" href="./#tools">기능</a>
+<a class="l" href="folders.html"><span class="v-t">학기·과목 폴더</span><span class="v-p">화면 둘러보기</span></a>
 <a class="l" href="try.html">체험하기</a>
 <a class="l" href="./#plans">요금</a>
 <a class="l" href="support.html">도움말</a>
 <a class="btn" href="./#get">설치 안내</a>
 </nav></header>
 <main id="main">
+<div class="v-t">
 <div class="hero sub"><div class="wrap"><h1><span class="mk">한 학기</span>는 이렇게 정리돼요</h1>
 <ol class="flow"><li><a href="#make"><b>시간표</b><span>듣는 과목을 넣고</span></a></li><li><a href="#sem"><b>학기 폴더</b><span>이번 학기를 한 화면에</span></a></li><li><a href="#course"><b>과목 폴더</b><span>과목 하나를 한 화면에</span></a></li></ol>
 </div></div>
@@ -74,19 +77,47 @@
 <h3>그날 수업으로</h3><p>그 쪽을 열고 녹음을 다시 들어요.</p></article>
 </div>
 </div></section>
+</div>
+<div class="v-p">
+<div class="hero sub"><div class="wrap"><h1>화면 다섯 개로 <span class="mk">한 학기</span>를 봐요</h1>
+<ol class="flow pn5"><li><a href="#s-home"><b>홈</b><span>오늘 하루</span></a></li><li><a href="#s-week"><b>시간표</b><span>수업과 진도</span></a></li><li><a href="#s-cal"><b>캘린더</b><span>한 달 일정</span></a></li><li><a href="#s-task"><b>과제</b><span>마감과 알림</span></a></li><li><a href="#s-gpa"><b>성적</b><span>평점과 학점</span></a></li></ol>
+</div></div>
+<section id="s-home"><div class="wrap"><h2>홈</h2>
+<div class="look"><div class="anat ph"><img src="assets/img/phone-home.webp" width="640" height="1385" alt="휴대폰 홈 화면. 지금 수업, D-day 두 개, 오늘 일정, TO-DO가 보여요." loading="lazy"><div class="pin" aria-hidden="true"><i style="left:3.6%;top:11.4%">1</i><i style="left:94.4%;top:10.9%">2</i><i style="left:94.4%;top:21.3%">3</i><i style="left:94.4%;top:35.8%">4</i><i style="left:94.4%;top:66.4%">5</i><i style="left:28.7%;top:86.0%">6</i></div></div><div><ol class="key"><li><i>1</i><div><b>지금 수업</b><span>남은 시간과 이어서 할 쪽</span></div></li><li><i>2</i><div><b>시험까지 며칠</b><span>중간·기말고사 주간까지 세요</span></div></li><li><i>3</i><div><b>가까운 일정</b><span>눌러서 다른 일정으로 바꿔요</span></div></li><li><i>4</i><div><b>오늘 일정</b><span>수업과 약속을 시간 순서로</span></div></li><li><i>5</i><div><b>TO-DO</b><span>네모를 누르면 끝낸 과제로</span></div></li><li><i>6</i><div><b>지금 몇 주차</b><span>누르면 날짜가 늘어나며 나와요</span></div></li></ol></div></div>
+</div></section>
+<section id="s-week"><div class="wrap"><h2>시간표와 진도</h2>
+<div class="look"><div class="anat ph"><img src="assets/img/phone-timetable.webp" width="640" height="1385" alt="휴대폰 시간표 화면." loading="lazy"><div class="pin" aria-hidden="true"><i style="left:64.1%;top:3.3%">1</i><i style="left:93.8%;top:10.2%">2</i><i style="left:45.6%;top:25.1%">3</i><i style="left:93.8%;top:76.8%">4</i></div></div><div><h3>시간표</h3><ol class="key"><li><i>1</i><div><b>학기 고르기</b><span>태블릿에도 똑같이 바뀌어요</span></div></li><li><i>2</i><div><b>시간표와 진도</b><span>옆으로 밀어도 넘어가요</span></div></li><li><i>3</i><div><b>과목 칸</b><span>누르면 강의실, 학점, 진도</span></div></li><li><i>4</i><div><b>지금 수업</b><span>없으면 다음 수업이 나와요</span></div></li></ol></div></div>
+<div class="look"><div class="anat ph"><img src="assets/img/phone-pg.webp" width="640" height="1385" alt="휴대폰 진도 화면. 과목마다 진도 막대가 보여요." loading="lazy"><div class="pin" aria-hidden="true"><i style="left:93.8%;top:23.0%">1</i><i style="left:66.2%;top:25.6%">2</i><i style="left:50.3%;top:41.1%">3</i></div></div><div><h3>과목별 진도</h3><ol class="key"><li><i>1</i><div><b>계획대로인지</b><span>밀렸으면 몇 회인지 알려 줘요</span></div></li><li><i>2</i><div><b>오늘까지 수업</b><span>까만 선이 있어야 할 자리예요</span></div></li><li><i>3</i><div><b>다음에 적을 수업</b><span>누르면 그 과목 진도로</span></div></li></ol></div></div>
+<div class="look"><div class="anat ph"><img src="assets/img/phone-progress.webp" width="640" height="1385" alt="휴대폰의 진도 적기 창." loading="lazy"><div class="pin" aria-hidden="true"><i style="left:92.8%;top:22.5%">1</i><i style="left:92.8%;top:33.2%">2</i><i style="left:92.8%;top:58.3%">3</i><i style="left:92.8%;top:84.4%">4</i></div></div><div><h3>진도 적기</h3><ol class="key"><li><i>1</i><div><b>수업함, 결석, 휴강</b><span>결석은 출석 점수에 반영돼요</span></div></li><li><i>2</i><div><b>나간 자료와 쪽</b><span>멈춘 다음 쪽이 채워져 있어요</span></div></li><li><i>3</i><div><b>녹음</b><span>태블릿에서 한 녹음을 골라요</span></div></li><li><i>4</i><div><b>메모</b><span>다음 시간에 볼 말을 남겨요</span></div></li></ol></div></div>
+</div></section>
+<section id="s-cal"><div class="wrap"><h2>캘린더</h2>
+<div class="look"><div class="anat ph"><img src="assets/img/phone-cal.webp" width="640" height="1385" alt="휴대폰 캘린더의 한 달 화면." loading="lazy"><div class="pin" aria-hidden="true"><i style="left:40.0%;top:3.1%">1</i><i style="left:83.6%;top:7.1%">2</i><i style="left:47.7%;top:25.1%">3</i><i style="left:52.8%;top:82.2%">4</i><i style="left:93.8%;top:84.4%">5</i></div></div><div><h3>한 달</h3><ol class="key"><li><i>1</i><div><b>달 고르기</b><span>옆으로 밀어서도 넘겨요</span></div></li><li><i>2</i><div><b>오늘로</b><span>보던 달에서 바로 돌아와요</span></div></li><li><i>3</i><div><b>색으로 구분</b><span>과목 색이 칸에 옅게 깔려요</span></div></li><li><i>4</i><div><b>그날 일정</b><span>위로 끌면 펼쳐져요</span></div></li><li><i>5</i><div><b>일정 추가</b><span>고른 날짜로 바로 적어요</span></div></li></ol></div></div>
+</div></section>
+<section id="s-task"><div class="wrap"><h2>과제</h2>
+<div class="look"><div class="anat ph"><img src="assets/img/phone-tasks.webp" width="640" height="1385" alt="휴대폰 과제 화면." loading="lazy"><div class="pin" aria-hidden="true"><i style="left:51.3%;top:10.2%">1</i><i style="left:7.7%;top:23.2%">2</i><i style="left:93.8%;top:23.2%">3</i><i style="left:93.8%;top:84.4%">4</i></div></div><div><h3>남은 과제</h3><ol class="key"><li><i>1</i><div><b>남은 과제, 끝낸 과제</b><span>옆으로 밀어 넘겨요</span></div></li><li><i>2</i><div><b>끝냄 표시</b><span>한 번 누르면 옮겨져요</span></div></li><li><i>3</i><div><b>마감까지 며칠</b><span>하루 남으면 색이 바뀌어요</span></div></li><li><i>4</i><div><b>과제 추가</b><span>시험과 할 일도 같이</span></div></li></ol></div></div>
+<div class="look"><div class="anat ph"><img src="assets/img/phone-add.webp" width="640" height="1385" alt="휴대폰의 과제 추가 창." loading="lazy"><div class="pin" aria-hidden="true"><i style="left:93.8%;top:19.2%">1</i><i style="left:93.8%;top:36.5%">2</i><i style="left:93.8%;top:55.7%">3</i><i style="left:93.8%;top:75.1%">4</i></div></div><div><h3>적기</h3><ol class="key"><li><i>1</i><div><b>네 가지 종류</b><span>과제, 시험, 할 일, 일정</span></div></li><li><i>2</i><div><b>마감</b><span>시간 없이 날짜만 적어도 돼요</span></div></li><li><i>3</i><div><b>과목</b><span>고르면 과목 색으로 보여요</span></div></li><li><i>4</i><div><b>알림</b><span>하루 전 밤 9시, 당일 아침 8시</span></div></li></ol></div></div>
+</div></section>
+<section id="s-gpa"><div class="wrap"><h2>성적</h2>
+<div class="look"><div class="anat ph"><img src="assets/img/phone-grades.webp" width="640" height="1385" alt="휴대폰 성적 화면." loading="lazy"><div class="pin" aria-hidden="true"><i style="left:92.8%;top:11.6%">1</i><i style="left:50.0%;top:25.1%">2</i><i style="left:92.8%;top:42.9%">3</i><i style="left:94.4%;top:86.7%">4</i></div></div><div><ol class="key"><li><i>1</i><div><b>전체와 전공</b><span>전공 평점만 따로 봐요</span></div></li><li><i>2</i><div><b>학기별 평점</b><span>학기가 쌓이면 선으로 이어져요</span></div></li><li><i>3</i><div><b>성적 적기</b><span>눌러서 A+부터 골라요</span></div></li><li><i>4</i><div><b>졸업 요건</b><span>이수 학점을 막대로 보여요</span></div></li></ol></div></div>
+</div></section>
+</div>
 <section id="devices"><div class="wrap side">
 <div class="one"><div class="ph"><img src="assets/img/phone-progress.webp" width="640" height="1385" alt="휴대폰의 진도 적기 화면. 수업함, 결석, 휴강을 고르고 나간 자료와 쪽을 적어요." loading="lazy"></div></div>
-<div><h2>진도는 휴대폰에서도</h2>
+<div><h2><span class="v-t">진도는 휴대폰에서도</span><span class="v-p">태블릿과 나눠서 써요</span></h2>
 <table class="dev"><thead><tr><th scope="col"><span class="vh">할 수 있는 일</span></th><th scope="col">휴대폰</th><th scope="col">태블릿·PC</th></tr></thead><tbody>
 <tr><th scope="row">진도와 메모 적기</th><td><svg viewBox="0 0 24 24" role="img" aria-label="돼요"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td><td><svg viewBox="0 0 24 24" role="img" aria-label="돼요"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td></tr><tr><th scope="row">휴강·결석·보강</th><td><svg viewBox="0 0 24 24" role="img" aria-label="돼요"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td><td><svg viewBox="0 0 24 24" role="img" aria-label="돼요"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td></tr><tr><th scope="row">폴더 만들기</th><td><span class="no" role="img" aria-label="안 돼요"></span></td><td><svg viewBox="0 0 24 24" role="img" aria-label="돼요"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td></tr><tr><th scope="row">강의 자료 열기</th><td><span class="no" role="img" aria-label="안 돼요"></span></td><td><svg viewBox="0 0 24 24" role="img" aria-label="돼요"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td></tr><tr><th scope="row">강의계획서 읽기</th><td><span class="no" role="img" aria-label="안 돼요"></span></td><td><svg viewBox="0 0 24 24" role="img" aria-label="돼요"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></td></tr>
 </tbody></table></div></div></section>
 <section id="tips"><div class="wrap faq"><h2>알아 두면 좋아요</h2><div>
-<details><summary>시간표를 넣으면 폴더가 저절로 생기나요?</summary><p>아니요. 시간표 화면에서 ‘이번 학기 폴더 만들기’를 한 번 눌러야 만들어져요.</p></details>
-<details><summary>진도 칸이나 D-day가 안 보여요</summary><p>개강일이 있어야 주차를 셀 수 있어요. 시간표에서 개강일을 정하면 나타나요. 수업 시간이 없는 과목은 진도 칸이 생기지 않아요.</p></details>
-<details><summary>폴더 이름을 바꾸거나 옮기면 기록이 사라지나요?</summary><p>필로그 안에서 바꾸면 진도와 성적, 강의계획서 연결이 그대로 따라가요.</p></details>
-<details><summary>강의계획서를 읽지 못해요</summary><p>종이를 스캔했거나 사진으로 만든 PDF에는 글자 정보가 없어서 읽을 수 없어요. 비율과 시험 날짜를 직접 적어 주세요.</p></details>
+<details class="v-t"><summary>시간표를 넣으면 폴더가 저절로 생기나요?</summary><p>아니요. 시간표 화면에서 ‘이번 학기 폴더 만들기’를 한 번 눌러야 만들어져요.</p></details>
+<details class="v-t"><summary>진도 칸이나 D-day가 안 보여요</summary><p>개강일이 있어야 주차를 셀 수 있어요. 시간표에서 개강일을 정하면 나타나요. 수업 시간이 없는 과목은 진도 칸이 생기지 않아요.</p></details>
+<details class="v-t"><summary>폴더 이름을 바꾸거나 옮기면 기록이 사라지나요?</summary><p>필로그 안에서 바꾸면 진도와 성적, 강의계획서 연결이 그대로 따라가요.</p></details>
+<details class="v-t"><summary>강의계획서를 읽지 못해요</summary><p>종이를 스캔했거나 사진으로 만든 PDF에는 글자 정보가 없어서 읽을 수 없어요. 비율과 시험 날짜를 직접 적어 주세요.</p></details>
+<details class="v-p"><summary>처음 켰는데 시간표가 비어 있어요</summary><p>시간표는 태블릿이나 PC에서 만들어요. 같은 필로그 계정으로 로그인하면 핸드폰에도 저절로 나타나요.</p></details>
+<details class="v-p"><summary>D-day나 주차가 안 보여요</summary><p>개강일이 있어야 주차를 셀 수 있어요. 태블릿이나 PC의 학기 폴더에 개강일을 넣으면 핸드폰에도 나타나요.</p></details>
+<details class="v-p"><summary>알림이 오지 않아요</summary><p>휴대폰 설정에서 필로그 알림이 켜져 있는지, 과제를 적을 때 알림 스위치를 켰는지 확인해 주세요.</p></details>
+<details class="v-p"><summary>고양이를 숨기고 싶어요</summary><p>오른쪽 위 동그란 계정 버튼을 누르고 펫에서 ‘사용 안 함’을 골라요. 로봇으로 바꿀 수도 있어요.</p></details>
 </div></div></section>
-<div class="wrap get"><div><h2>필로그의 다른 기능</h2><p class="lead">PDF 필기, 녹음, 문서 노트도 있어요.</p></div><div class="cta"><a class="btn" href="./#ink">기능 보기</a><a class="btn q" href="./#get">설치 안내</a></div></div>
+<div class="wrap get"><div><h2>필로그의 다른 기능</h2><p class="lead v-t">PDF 필기, 녹음, 문서 노트도 있어요.</p><p class="lead v-p">필기와 문서, 녹음은 태블릿과 PC에서 해요. 위쪽에서 태블릿을 고르면 볼 수 있어요.</p></div><div class="cta"><a class="btn v-t" href="./#tools">기능 보기</a><a class="btn v-p" href="try.html">직접 써 보기</a><a class="btn q" href="./#get">설치 안내</a></div></div>
 </main>
 <footer><div class="wrap">
 <a href="privacy.html">개인정보처리방침</a>
@@ -96,6 +127,5 @@
 <a href="support.html">도움말·문의</a>
 <span class="cp">© 2026 필로그</span>
 </div></footer>
-<script>const n=document.querySelector('.nav'),s=()=>n.classList.toggle('stuck',scrollY>8);addEventListener('scroll',s,{passive:true});s();</script>
 </body>
 </html>
