@@ -128,16 +128,13 @@ footer .cp{margin-left:auto;color:var(--sub)}
 .key b{display:block;font-size:19px;font-weight:700;line-height:1.5}.key span{color:var(--sub);font-size:16px;line-height:1.5;display:block}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:56px}
 .cards.two2{grid-template-columns:1fr 1fr}.cards+.cards{margin-top:20px}
-.fc{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;padding-bottom:10px}
+.fc{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;padding-bottom:26px}
 .fc figure{height:300px;overflow:hidden;background:var(--soft);padding:28px 28px 0;display:grid;justify-items:center;align-items:start}
 .fc.big figure{height:610px}
 .fc figure img{border-radius:16px 16px 0 0;box-shadow:0 14px 34px -14px rgba(20,32,64,.35)}
 #grade figure img{border-radius:16px}
 #books figure{align-items:center;padding-bottom:28px}#books figure img,#back figure img{border-radius:16px}
 .fc h3{font-size:22px;padding:22px 26px 0}.fc>p{color:var(--sub);padding:4px 26px 0;font-size:16px}
-.fc details{border:0;padding:0 26px}.fc summary{color:var(--pri);font-size:16px;padding:12px 0;display:inline-block;padding-right:24px}
-.fc summary::after{right:4px;top:19px;width:8px;height:8px;border-color:var(--pri)}.fc details[open] summary::after{top:23px}
-.fc details ul{display:grid;gap:12px;padding-bottom:16px}.fc details b{display:block;font-weight:650;font-size:16px}.fc details li span{color:var(--sub);font-size:15px;display:block}
 .tags{display:flex;flex-wrap:wrap;gap:8px;padding:12px 26px 0}.tags li{font-size:15px;font-weight:650;line-height:1;padding:8px 12px;border-radius:10px}
 .tags .o{background:#dfe2e8;color:#454c59}.tags .a{background:#fde1e1;color:#a32020}.tags .x{background:#ebe1fb;color:#6633b0}.tags .r{background:#ffe6e0;color:#a8321a}
 .dev{border-collapse:collapse;width:100%;margin-top:24px}.dev th,.dev td{padding:14px 0;border-bottom:1px solid var(--line);text-align:center}.dev tbody th{text-align:left;font-weight:600}.dev thead th{font-size:15px;color:var(--sub);font-weight:600;width:26%}.dev thead th:first-child{width:auto}
