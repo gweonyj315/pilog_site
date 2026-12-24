@@ -10,7 +10,8 @@ Object.assign(I, {
   grid: 'M4 4h6.500v6.500H4zM13.5 4H20v6.500h-6.500zM4 13.500h6.500V20H4zM13.5 13.500H20V20h-6.500z', mark: 'M6.5 3.500h11v17l-5.5-4-5.5 4z', dots: 'M5 12h.01M12 12h.01M19 12h.01', down: 'M7 10l5 5 5-5', lock: 'M5.5 10.500h13v10h-13zM8 10.500v-3a4 4 0 018 0v3', auto: 'M4 7h16M4 17h16M12 9.500v5M10 11l2-2 2 2M10 13l2 2 2-2', line: 'M4 19L20 5', cover: 'M4 9h16v6H4z', quiz: 'M9 7h11M9 12h11M9 17h11M4 7l1 1 2-2M4 12l1 1 2-2M5 17h.01',
   rect: 'M6.5 6h11a3 3 0 013 3v6a3 3 0 01-3 3h-11a3 3 0 01-3-3V9a3 3 0 013-3z', dia: 'M12 3.500l8.5 8.5-8.5 8.500L3.5 12z', oval: 'M12 4c4.7 0 8.5 3.6 8.5 8s-3.8 8-8.5 8-8.5-3.6-8.5-8S7.3 4 12 4z', dash: 'M4 19l2.4-2.1M8.400 15.200l2.400-2.100M12.800 11.300l2.400-2.100M17.200 7.400L20 5', arrow: 'M4 19L20 5M13.500 5H20v6.500', play: 'M8 5l11 7-11 7z', stop: 'M7 7h10v10H7z', pause: 'M8.5 6v12M15.5 6v12', find: 'M10.5 4a6.5 6.5 0 100 13 6.5 6.5 0 000-13zM15.5 15.500L20 20', up: 'M7 14l5-5 5 5',
   al: 'M4 6h16M4 10h10M4 14h16M4 18h10', ac: 'M4 6h16M7 10h10M4 14h16M7 18h10', ar: 'M4 6h16M10 10h10M4 14h16M10 18h10', aj: 'M4 6h16M4 10h16M4 14h16M4 18h16', ol: 'M10 6h10M10 12h10M10 18h10M4 4.500l1.5-.8V8M4 11h2.500L4 14.500h2.500M4 17h2.500l-1.5 1.500c2 0 2 2-1 2', out: 'M4 5h16M11 10h9M11 14h9M4 19h16M7.5 9.500L4.5 12l3 2.5', ind: 'M4 5h16M11 10h9M11 14h9M4 19h16M4.5 9.500l3 2.5-3 2.5', lh: 'M11 6h9M11 12h9M11 18h9M5.5 4v16M3.5 6l2-2 2 2M3.5 18l2 2 2-2', para: 'M17 4v16M12.5 20V4H19M12.5 4a4.5 4.5 0 000 9',
-  brk: 'M6 3v5h12V3M6 21v-5h12v5M3 12h3M9 12h3M15 12h3M20.5 12h.5', hr: 'M4 12h16M8 7h8M8 17h8', link: 'M10 14a4 4 0 005.7 0l3-3A4 4 0 0013 5.300l-1 1M14 10a4 4 0 00-5.7 0l-3 3A4 4 0 0011 18.700l1-1', date: 'M4 6h16v14H4zM4 10h16M8 3.500V7M16 3.500V7', sym: 'M8 20H4.500v-2H8a7 7 0 118 0h3.500v2H16', paper: 'M6 3h9l4 4v14H6zM14.5 3v5H19', rot: 'M4 8h10v10H4zM17 6h3v7M18 11l2 2 2-2', mg: 'M4 3h16v18H4zM8 7h8v10H8z', cnt: 'M5 6V4.500h14V6M12 4.500V19M9.5 19h5', ink: 'M4 19c4 0 3-5 6-5s1 4 4 4 3-2 6-2M13 11l6-7 2 2-6 6-2.5.5z'
+  brk: 'M6 3v5h12V3M6 21v-5h12v5M3 12h3M9 12h3M15 12h3M20.5 12h.5', hr: 'M4 12h16M8 7h8M8 17h8', link: 'M10 14a4 4 0 005.7 0l3-3A4 4 0 0013 5.300l-1 1M14 10a4 4 0 00-5.7 0l-3 3A4 4 0 0011 18.700l1-1', date: 'M4 6h16v14H4zM4 10h16M8 3.500V7M16 3.500V7', sym: 'M8 20H4.500v-2H8a7 7 0 118 0h3.500v2H16', paper: 'M6 3h9l4 4v14H6zM14.5 3v5H19', rot: 'M4 8h10v10H4zM17 6h3v7M18 11l2 2 2-2', mg: 'M4 3h16v18H4zM8 7h8v10H8z', cnt: 'M5 6V4.500h14V6M12 4.500V19M9.5 19h5', again: 'M4.5 12a7.5 7.5 0 107.500-7.500A7.800 7.800 0 006.300 7M4.500 3.500V7.500h4', gear: 'M12 8.800a3.200 3.200 0 100 6.400 3.200 3.200 0 000-6.400zM10.300 3h3.400l.6 2.500 1.700 1 2.500-.7 1.700 3-1.900 1.800v2l1.900 1.800-1.700 3-2.500-.7-1.700 1-.6 2.500h-3.400l-.6-2.500-1.700-1-2.500.7-1.700-3 1.900-1.800v-2L3.800 8.800l1.700-3 2.500.7 1.700-1z', plain: 'M5 5h11M10.500 5l-3 14M4.500 19H11M15 13.500l5.500 5.500M20.500 13.500L15 19',
+  ink: 'M4 19c4 0 3-5 6-5s1 4 4 4 3-2 6-2M13 11l6-7 2 2-6 6-2.5.5z'
 });
 const clamp = (v, a, b) => Math.max(a, Math.min(b, v)), esc = s => s.replace(/[&<>]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
 const KIND = { b: '볼펜', p: '연필', f: '만년필' };
@@ -28,6 +29,8 @@ const T = { tool: 'pen', prev: 'pen', kind: 'b', size: { b: [1.5, 2.5, 4], p: [1
 const sizeKey = () => T.tool === 'pen' ? T.kind : T.tool, sizeOf = k => T.size[k][T.at[k]];
 const btn = (cls, lab, on, ...kids) => h('button', { type: 'button', className: cls, title: lab, 'aria-label': lab, onclick: on }, kids);
 const tabs = [];
+/* 발표 모드 설정: 이 탭에서만 이어져요 */
+const PS = { on: false, mode: 'up', min: 10, ff: '', fs: 19, fc: '#ffffff' }, SAYC = ['#ffffff', '#c9cfda', '#ff6b6b', '#ffa94d', '#ffd43b', '#69db7c', '#4dabf7', '#9775fa', '#f783ac'], SAYH = ['rgba(255,212,59,.38)', 'rgba(255,146,43,.38)', 'rgba(247,131,172,.38)', 'rgba(105,219,124,.34)', 'rgba(77,171,247,.38)', 'rgba(151,117,250,.4)'];
 
 /* ---------- 수식: 자주 쓰는 LaTeX를 MathML로 ---------- */
 const SYM = { alpha: 'α', beta: 'β', gamma: 'γ', delta: 'δ', epsilon: 'ε', theta: 'θ', lambda: 'λ', mu: 'μ', pi: 'π', rho: 'ρ', sigma: 'σ', tau: 'τ', phi: 'φ', omega: 'ω', Delta: 'Δ', Sigma: 'Σ', Omega: 'Ω', Phi: 'Φ', infty: '∞', partial: '∂' };
@@ -399,12 +402,93 @@ function frame(c, f, kind) {
   fbar.append(h('div', {}, ico('find'), fin, fn2, btn('tl', '이전', () => step(-1), ico('up')), btn('tl', '다음', () => step(1), ico('down')), btn('tl', '찾기 닫기', () => V.findOff(), ico('x'))));
   if (kind === 'doc') fbar.append(h('div', {}, rin, h('button', { type: 'button', className: 'b', onclick: () => { const x = hits[hi]; if (!x) return; V.tEdit(() => { x.g.deleteContents(); x.g.insertNode(document.createTextNode(rin.value)); }); const k = hi; findAll(); hi = hits.length ? Math.min(k, hits.length - 1) : -1; markF(); } }, '바꾸기'), h('button', { type: 'button', className: 'b', onclick: () => { const n = hits.length; if (!n) return; V.tEdit(() => { for (const x of hits.slice().reverse()) { x.g.deleteContents(); x.g.insertNode(document.createTextNode(rin.value)); } }); search(); toast(n + '곳을 바꿨어요.'); } }, '모두 바꾸기')));
 
-  /* 발표 모드 */
-  V.present = () => {
-    endText(); drop(); let i = V.at || 0, sec = 0, run = true; const sl = h('div', { className: 'psl' }), n = h('span', { className: 'cnt' }), ta = h('textarea', { placeholder: '이 쪽에서 말할 내용을 적어 두세요.', 'aria-label': '대본', oninput: () => setPage(i, { say: ta.value }) }), clk = btn('tl ck2', '시계 멈춤, 시작', () => { run = !run; clk.classList.toggle('pz', !run); }, '00:00'), as = h('aside', {}, h('h3', {}, '대본'), ta);
-    const show = d => { i = clamp(i + d, 0, V.S.length - 1); sl.replaceChildren(mini(i, 1800)); sl.style.setProperty('--r', V.S[i].r); n.textContent = i + 1 + ' / ' + V.S.length; ta.value = L()[i].say || ''; };
-    const D = dialog('prs', '발표 모드', h('div', { className: 'pst' }, sl, h('div', { className: 'pbr' }, btn('tl', '앞 쪽', () => show(-1), ico('back')), n, btn('tl', '다음 쪽', () => show(1), ico('next')), clk, h('button', { type: 'button', className: 'tl', onclick: () => { as.hidden = !as.hidden; } }, '대본'), h('button', { type: 'button', className: 'tl', onclick: () => D.close() }, '발표 끝내기'))), as);
-    const tm = setInterval(() => { if (run) clk.textContent = mmss(++sec); }, 1000); D.addEventListener('close', () => { clearInterval(tm); V.goto(i); }); D.addEventListener('keydown', e => { if (e.target === ta) return; if (/ArrowRight|PageDown| /.test(e.key) && e.target.tagName !== 'BUTTON' || /ArrowRight|PageDown/.test(e.key)) { e.preventDefault(); show(1); } if (/ArrowLeft|PageUp/.test(e.key)) { e.preventDefault(); show(-1); } }); sl.onclick = () => show(1); if (innerWidth < 800) as.hidden = true; show(0);
+  /* 발표 모드: 한 쪽씩 크게 보여 주고, 옆에 쪽마다 대본과 시계를 둬요 */
+  V.present = async () => {
+    endText(); drop(); popClose();
+    let i = V.at || 0, ed = null, keep = null, hideT = 0, swipe = null; const N = V.S.length, D = {};
+    const svgB = (cls, lab, fn, ic, t) => h('button', { type: 'button', className: cls, 'aria-label': lab, title: lab, onclick: fn }, ico(ic), t ? h('span', {}, t) : null);
+    /* 시계 */
+    const ck = { run: false, base: 0, from: 0, iv: 0 }, ms = () => ck.base + (ck.run ? Date.now() - ck.from : 0);
+    const hms = v => { const s = Math.floor(v / 1000), hh = Math.floor(s / 3600), t = mmss(s % 3600); return hh ? hh + ':' + t : t; };
+    const tick = () => {
+      const now = ms(), goal = PS.min * 6e4, left = goal - now, down = PS.mode === 'down', t = !down ? hms(now) : left < 0 ? '+' + hms(-left) : hms(left + (ck.run ? 999 : 0));
+      big.textContent = pillT.textContent = t; for (const e of [clock, pill]) { e.classList.toggle('run', ck.run); e.classList.toggle('over', goal > 0 && left <= 0); e.classList.toggle('near', goal > 0 && left > 0 && left <= 6e4 && now > 0); }
+    };
+    const paintClock = () => {
+      goB.replaceChildren(ico(ck.run ? 'pause' : 'play')); goB.title = ck.run ? '멈춤' : '시작'; goB.setAttribute('aria-label', goB.title); minL.textContent = PS.mode === 'down' ? '시작' : '목표'; minI.title = PS.mode === 'down' ? '이 시간부터 거꾸로 세요' : '이 시간을 넘기면 빨갛게 바뀌어요. 0이면 목표가 없어요';
+      seg.querySelectorAll('button').forEach(b => { const on = b.dataset.m === PS.mode; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); }); tick();
+    };
+    const toggle = () => { if (ck.run) { ck.base = ms(); ck.run = false; clearInterval(ck.iv); } else { ck.from = Date.now(); ck.run = true; ck.iv = setInterval(tick, 200); } paintClock(); }, reset = () => { clearInterval(ck.iv); ck.run = false; ck.base = 0; paintClock(); };
+    const big = h('span', { className: 'pst' }), goB = h('button', { type: 'button', className: 'psc go', onclick: toggle }), minL = h('span'), minI = h('input', { type: 'number', min: 0, max: 180, inputMode: 'numeric', value: PS.min, 'aria-label': '목표 시간(분)', oninput: () => { PS.min = clamp(Math.round(+minI.value || 0), 0, 180); tick(); }, onblur: () => { minI.value = PS.min; } });
+    const seg = h('div', { className: 'psg', role: 'group', 'aria-label': '시계 종류' }, [['up', '초시계'], ['down', '타이머']].map(([m, t]) => h('button', { type: 'button', 'data-m': m, onclick: () => { if (PS.mode === m) return; PS.mode = m; if (m === 'down' && !PS.min) minI.value = PS.min = 10; reset(); } }, t)));
+    const clock = h('div', { className: 'psk' }, big, goB, svgB('psc', '처음으로', reset, 'again'), svgB('pss', '대본 기본 설정', () => setBox(), 'gear'), h('div', { className: 'psm' }, seg, h('label', {}, minL, minI, h('span', {}, '분'))));
+    let lt = 0, long = false; const pillT = h('span'), unpress = () => clearTimeout(lt), pill = h('button', { type: 'button', className: 'psp', 'aria-label': '시계: 누르면 시작하거나 멈추고, 길게 누르면 처음으로', onpointerdown: () => { long = false; unpress(); lt = setTimeout(() => { long = true; reset(); toast('시계를 처음으로 돌렸어요.'); }, 600); }, onpointerup: unpress, onpointerleave: unpress, onpointercancel: unpress, oncontextmenu: e => e.preventDefault(), onclick: () => { if (!long) toggle(); long = false; } }, h('i'), pillT);
+
+    /* 대본 꾸미기 */
+    const inEd = () => ed && document.activeElement === ed, mark = () => { const s = getSelection(); if (ed && s.rangeCount && ed.contains(s.anchorNode)) keep = s.getRangeAt(0).cloneRange(); };
+    const save = e => { if (!e.textContent.trim() && !e.querySelector('li')) e.textContent = ''; L()[+e.dataset.i].say.t = e.innerHTML; };
+    const deco = fn => { if (!ed) return toast('대본 칸을 누르고 글자를 고른 뒤에 눌러 주세요.'); ed.focus({ preventScroll: true }); if (keep) { const s = getSelection(); s.removeAllRanges(); s.addRange(keep); } document.execCommand('styleWithCSS', false, true); fn(); mark(); save(ed); lit(); }, cmd = (n, v) => deco(() => document.execCommand(n, false, v));
+    const lit = () => { bar.classList.toggle('act', !!inEd()); bar.querySelectorAll('[data-q]').forEach(b => { let on = false; if (inEd()) try { on = document.queryCommandState(b.dataset.q); } catch (e) { /* 모르는 명령 */ } b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); }); };
+    const STEP = [.7, .8, .9, 1, 1.15, 1.3, 1.5, 1.75, 2], grow = d => deco(() => {
+      const s = getSelection(); if (s.isCollapsed) return toast('크기를 바꿀 글자를 먼저 골라 주세요.');
+      const px = e => parseFloat(getComputedStyle(e).fontSize), r = s.getRangeAt(0), at = r.startContainer.nodeType === 3 && r.startOffset === r.startContainer.length && r.startContainer.nextSibling ? r.startContainer.nextSibling : r.startContainer, now = px(at.nodeType === 1 ? at : at.parentElement) / px(ed), to = d > 0 ? STEP.find(v => v > now + .02) : STEP.filter(v => v < now - .02).pop(); if (!to) return;
+      document.execCommand('styleWithCSS', false, false); document.execCommand('fontSize', false, 7); const got = [];
+      for (const f2 of [...ed.querySelectorAll('font[size="7"]')]) { const sp = h('span', { style: 'font-size:' + to + 'em' }, [...f2.childNodes]); sp.querySelectorAll('[style]').forEach(x => { x.style.fontSize = ''; }); let up = f2.parentElement; f2.replaceWith(sp); while (up && up !== ed) { if (up.style.fontSize && up.textContent === sp.textContent) up.style.fontSize = ''; up = up.parentElement; } sp.style.fontSize = to * px(ed) / px(sp.parentElement) + 'em'; got.push(sp); }
+      if (got.length) { const q = document.createRange(); q.setStart(got[0], 0); q.setEnd(got[got.length - 1], got[got.length - 1].childNodes.length); s.removeAllRanges(); s.addRange(q); }
+    });
+    const B = (lab, fn, kid, q) => h('button', { type: 'button', className: 'psb', title: lab, 'aria-label': lab, 'data-q': q || null, onmousedown: e => e.preventDefault(), onclick: e => fn(e.currentTarget) }, kid);
+    let pick = null, pickA = null; const shut = () => { if (pick) pick.remove(); pick = pickA = null; };
+    const hues = (a, list, ok, none) => { const same = pickA === a; shut(); if (same) return; mark(); const take = v => { shut(); ok(v); }; pickA = a; pick = h('div', { className: 'psh2' }, none ? h('button', { type: 'button', className: 'nn', onmousedown: e => e.preventDefault(), onclick: () => take('') }, none) : null, list.map(c2 => h('button', { type: 'button', style: 'background:' + c2, 'aria-label': '색 ' + c2, onmousedown: e => e.preventDefault(), onclick: () => take(c2) })), h('label', { className: 'any', title: '색 팔레트에서 고르기' }, '+', h('input', { type: 'color', value: '#ff6b6b', 'aria-label': '색 팔레트에서 고르기', onchange: e => take(none ? e.target.value + '61' : e.target.value) }))); note.append(pick); const r = a.getBoundingClientRect(), R = note.getBoundingClientRect(); pick.style.left = clamp(r.left - R.left, 8, R.width - pick.offsetWidth - 8) + 'px'; pick.style.top = r.bottom - R.top + note.scrollTop + 6 + 'px'; };
+    const fs = h('select', { 'aria-label': '글꼴', onmousedown: mark, onchange: () => cmd('fontName', fs.value || 'inherit') }, h('option', { value: '' }, '기본 글꼴'), FONTS.map(([v, n]) => h('option', { value: v, style: 'font-family:' + ff(v) }, n))), under = c2 => h('i', { style: 'background:' + c2 });
+    const bar = h('div', { className: 'psd', role: 'toolbar', 'aria-label': '대본 꾸미기' }, fs, B('글자 작게', () => grow(-1), ['가', h('sup', {}, '−')]), B('글자 크게', () => grow(1), ['가', h('sup', {}, '+')]), B('왼쪽 맞춤', () => cmd('justifyLeft'), ico('al'), 'justifyLeft'), B('가운데 맞춤', () => cmd('justifyCenter'), ico('ac'), 'justifyCenter'), B('글머리 기호', () => cmd('insertUnorderedList'), ico('list'), 'insertUnorderedList'),
+      B('굵게', () => cmd('bold'), h('b', {}, 'B'), 'bold'), B('기울임', () => cmd('italic'), h('i', { className: 'it' }, 'I'), 'italic'), B('밑줄', () => cmd('underline'), h('u', {}, 'U'), 'underline'), B('취소선', () => cmd('strikeThrough'), h('s', {}, 'S'), 'strikeThrough'),
+      B('글자 색', a => hues(a, SAYC, c2 => { a.lastChild.style.background = c2; cmd('foreColor', c2); }), [h('span', {}, '가'), under('#ff6b6b')]), B('형광펜', a => hues(a, SAYH, c2 => { if (c2) a.lastChild.style.background = c2; cmd('hiliteColor', c2 || 'transparent'); }, '형광 없음'), [ico('hl'), under('#ffd43b')]), B('꾸밈 지우기', () => deco(() => { document.execCommand('removeFormat'); document.execCommand('hiliteColor', false, 'transparent'); }), ico('plain')));
+
+    /* 대본 목록: 지금 쪽은 크고 또렷하게, 나머지는 흐리게 */
+    const list = h('div', { className: 'psl' }, L().map((p, k) => { const e = h('div', { className: 'psy', contentEditable: 'true', spellcheck: false, role: 'textbox', 'aria-multiline': 'true', 'aria-label': k + 1 + '쪽 대본', 'data-i': k, 'data-ph': '대본을 적어 주세요', onfocus: () => { if (ed !== e) keep = null; ed = e; lit(); }, onblur: () => setTimeout(lit, 0), oninput: () => save(e), onpaste: v => { v.preventDefault(); document.execCommand('insertText', false, v.clipboardData.getData('text/plain')); }, ondrop: v => v.preventDefault() }); e.innerHTML = p.say.t; return h('section', {}, h('button', { type: 'button', className: 'psn', 'aria-label': k + 1 + '쪽으로 가기', onclick: () => show(k) }, String(k + 1).padStart(2, '0')), e); }));
+    const at2 = h('span'), note = h('aside', { className: 'pso', 'aria-label': '대본' }, h('div', { className: 'pst2' }, h('b', {}, '대본'), at2), clock, bar, list, h('p', {}, '적는 대로 이 노트에 남아요. 체험판을 닫으면 사라져요.'));
+    const style = () => { note.style.setProperty('--sf', PS.ff ? ff(PS.ff) : 'inherit'); note.style.setProperty('--sz', PS.fs + 'px'); note.style.setProperty('--sc', PS.fc); };
+    const setBox = () => {
+      const pv = h('div', { className: 'psv' }, '안녕하세요. 발표를 시작할게요.'), szT = h('b'), row = h('div', { className: 'psw' }), sel = h('select', { 'aria-label': '글꼴', onchange: () => { PS.ff = sel.value; draw(); } }, h('option', { value: '' }, '앱 글꼴'), FONTS.map(([v, n]) => h('option', { value: v }, n))); sel.value = PS.ff;
+      const draw = () => { style(); pv.style.cssText = `font-family:${PS.ff ? ff(PS.ff) : 'inherit'};font-size:${PS.fs}px;color:${PS.fc}`; szT.textContent = PS.fs + 'px'; row.replaceChildren(...SAYC.concat(SAYC.includes(PS.fc) ? [] : PS.fc).map(c2 => h('button', { type: 'button', className: c2 === PS.fc ? 'on' : '', style: 'background:' + c2, 'aria-label': '색 ' + c2, 'aria-pressed': String(c2 === PS.fc), onclick: () => { PS.fc = c2; draw(); } })), h('label', { className: 'any', title: '색 팔레트에서 고르기' }, '+', h('input', { type: 'color', value: PS.fc, 'aria-label': '색 팔레트에서 고르기', onchange: e => { PS.fc = e.target.value; draw(); } }))); }, size = d => { PS.fs = clamp(PS.fs + d, 12, 40); draw(); };
+      dialog('pse', '발표 대본 기본', h('form', { method: 'dialog' }, h('h3', {}, '발표 대본 기본'), pv, h('label', {}, h('span', {}, '글꼴'), sel), h('div', {}, h('span', {}, '글자 크기'), h('div', { className: 'pstp' }, h('button', { type: 'button', 'aria-label': '대본 글자 작게', onclick: () => size(-1) }, '−'), szT, h('button', { type: 'button', 'aria-label': '대본 글자 크게', onclick: () => size(1) }, '+'))), h('div', {}, h('span', {}, '글자 색'), row), h('div', { className: 'rw' }, h('button', { className: 'b pri' }, '닫기')))); draw();
+    };
+
+    /* 쪽 넘기기: 화살표, 화면 왼쪽과 오른쪽 누르기, 끌어서 넘기기 */
+    const sl = h('div', { className: 'psi' }), pgT = h('span', { className: 'psq' }), prev = svgB('psa l', '앞 쪽', () => show(i - 1), 'back'), next = svgB('psa r', '다음 쪽', () => show(i + 1), 'next'), stage = h('div', { className: 'psx' }, sl, prev, next, pgT);
+    const show = k => {
+      k = clamp(k, 0, N - 1); if (k === i && sl.firstChild) return; i = k; sl.replaceChildren(mini(i, 1800)); sl.style.setProperty('--r', V.S[i].r); sl.setAttribute('aria-label', i + 1 + '쪽'); pgT.textContent = i + 1 + ' / ' + N; at2.textContent = i + 1 + ' / ' + N + '쪽'; prev.disabled = !i; next.disabled = i === N - 1;
+      [...list.children].forEach((e, n) => e.classList.toggle('on', n === i)); aim();
+    };
+    const aim = () => { const e = list.children[i]; list.scrollTo({ top: e.offsetTop - 8, behavior: PS.on && !matchMedia('(prefers-reduced-motion:reduce)').matches ? 'smooth' : 'auto' }); };
+    const slide = (x, t) => { sl.style.transition = t ? 'transform .2s ease-out,opacity .2s ease-out' : 'none'; sl.style.transform = x ? `translateX(${x}px)` : ''; sl.style.opacity = x ? Math.max(.35, 1 - Math.abs(x) / stage.clientWidth) : ''; };
+    stage.onpointerdown = e => { if (e.target.closest('button') || e.button) return; swipe = { id: e.pointerId, x: e.clientX, y: e.clientY, t: Date.now(), on: false }; };
+    stage.onpointermove = e => { const s = swipe; if (!s || s.id !== e.pointerId) return; const dx = e.clientX - s.x; if (!s.on) { if (Math.abs(dx) < 9 || Math.abs(dx) < Math.abs(e.clientY - s.y)) return; s.on = true; stage.setPointerCapture(s.id); } slide((dx > 0 ? !i : i === N - 1) ? dx / 3 : dx); };
+    const lift = e => {
+      const s = swipe; if (!s || s.id !== e.pointerId) return; swipe = null; const dx = e.clientX - s.x, dt = Date.now() - s.t, W = stage.clientWidth, d = dx < 0 ? 1 : -1, ok = e.type === 'pointerup';
+      if (!s.on) { if (ok && dt < 500 && Math.abs(dx) < 10 && Math.abs(e.clientY - s.y) < 10) show(i + (e.clientX - stage.getBoundingClientRect().left < W / 3 ? -1 : 1)); return; }
+      if (!ok || !V.S[i + d] || !(Math.abs(dx) > W * .18 || Math.abs(dx) > 40 && Math.abs(dx) / dt > .5)) return slide(0, true);
+      slide(-d * W * .6, true); setTimeout(() => { show(i + d); slide(d * W * .4); sl.offsetWidth; slide(0, true); }, 180);
+    };
+    stage.onpointerup = stage.onpointercancel = lift;
+    const wake = () => { D.el.classList.add('wake'); clearTimeout(hideT); hideT = setTimeout(() => D.el.classList.remove('wake'), 2500); };
+    const says = on => { PS.on = on; D.el.classList.toggle('says', on); note.inert = !on; tog.classList.toggle('on', on); tog.setAttribute('aria-pressed', String(on)); tog.title = on ? '대본 닫기' : '대본 보기'; tog.setAttribute('aria-label', tog.title); shut(); if (on) aim(); };
+    const tog = h('button', { type: 'button', className: 'psj', onclick: () => says(!PS.on) }, ico('doc'), h('span', {}, '대본'));
+
+    const fsE = () => document.fullscreenElement; let mine = false;
+    if (!fsE() && document.documentElement.requestFullscreen) try { await Promise.race([document.documentElement.requestFullscreen().then(() => { mine = true; }), new Promise(r => setTimeout(r, 700))]); } catch (e) { /* 전체 화면을 막아 둔 브라우저에서는 창 안에서 보여요 */ }
+    if (V.dead) { if (mine) document.exitFullscreen(); return; }
+    const el = D.el = dialog('psh', '발표 모드', stage, note, svgB('psz', '발표 끝내기', () => el.close(), 'x', '발표 끝내기'), pill, tog); el.append(tst);
+    const typing = t => t.closest && t.closest('.psy,select,input'), sel2 = () => { if (inEd()) { mark(); lit(); } }, fsOff = () => { if (mine && !fsE()) { mine = false; if (typing(document.activeElement)) document.activeElement.blur(); else el.close(); } };
+    document.addEventListener('selectionchange', sel2); document.addEventListener('fullscreenchange', fsOff);
+    el.addEventListener('pointermove', wake); el.addEventListener('pointerdown', e => { wake(); if (pick && !e.target.closest('.psh2,.psb')) shut(); });
+    el.addEventListener('cancel', e => { if (e.target === el && typing(document.activeElement)) { e.preventDefault(); document.activeElement.blur(); } });
+    el.addEventListener('close', e => { if (e.target !== el) return; clearInterval(ck.iv); clearTimeout(hideT); clearTimeout(lt); document.removeEventListener('selectionchange', sel2); document.removeEventListener('fullscreenchange', fsOff); if (mine && fsE()) document.exitFullscreen(); if (V.dead) return; V.stage.append(tst); V.goto(i); });
+    el.addEventListener('keydown', e => {
+      wake(); if (e.target.closest('dialog') !== el) return; if (e.key === 'Escape' && typing(e.target)) { e.preventDefault(); e.target.blur(); return; } if (typing(e.target) || e.ctrlKey || e.metaKey || e.altKey) return;
+      const k = e.key, press = (k === ' ' || k === 'Enter') && e.target.closest('button'), to = press ? null : /^(ArrowRight|ArrowDown|PageDown| |Enter)$/.test(k) ? i + 1 : /^(ArrowLeft|ArrowUp|PageUp|Backspace)$/.test(k) ? i - 1 : k === 'Home' ? 0 : k === 'End' ? N - 1 : null; if (to != null) { e.preventDefault(); show(to); }
+    });
+    style(); paintClock(); lit(); show(i); says(PS.on); wake(); el.tabIndex = -1; el.focus();
   };
   V.fingerItem = () => [T.finger ? '펜·마우스로만 쓰기' : '손가락으로도 쓰기', () => { T.finger = !T.finger; toast(T.finger ? '손가락으로도 써요. 두 손가락으로 넘겨요.' : '손가락은 화면을 넘겨요.'); }];
 
@@ -414,7 +498,7 @@ function frame(c, f, kind) {
     if (!inBox || typing) return; if (m && k === 'f' && root.contains(e.target)) { e.preventDefault(); return V.find(); } if (V.tx) return;
     if (m && (k === 'z' || k === 'y')) { e.preventDefault(); if (k === 'y' || e.shiftKey) V.redo(); else V.undo(); } else if (/Delete|Backspace/.test(e.key) && V.sel) { e.preventDefault(); V.del(); }
   };
-  addEventListener('keydown', keyd, true); const ro = new ResizeObserver(() => V.fit()); ro.observe(stage); V.sc = sc; V.pal = pal; V.mid = mid; V.left = left; V.L = L; V.menuFn = menu; V.endText = endText; V.drop = drop;
+  addEventListener('keydown', keyd, true); const ro = new ResizeObserver(() => V.fit()); ro.observe(stage); V.sc = sc; V.stage = stage; V.pal = pal; V.mid = mid; V.left = left; V.L = L; V.menuFn = menu; V.endText = endText; V.drop = drop;
   V.fit = () => { V.size(); vis(); }; V.stop = () => { endText(); V.dead = true; if (rec && rec.stop && rec.state !== 'inactive') rec.stop(); f.ui.top = sc.scrollTop; ro.disconnect(); removeEventListener('keydown', keyd, true); cancelAnimationFrame(lasR); cancelAnimationFrame(vraf); clearTimeout(hold); clearTimeout(sT); V.off.forEach(x => x()); };
   V.start = pg => { drawPal(); hist(); ev.dataset.tool = T.tool; requestAnimationFrame(() => { if (V.dead) return; const ot = strip.querySelector('.etb.on'); if (ot) ot.parentElement.scrollLeft = ot.offsetLeft - 60; V.fit(); if (pg) V.goto(pg - 1); else sc.scrollTop = f.ui.top || 0; vis(); drawSide(); }); };
   return V;
@@ -423,12 +507,13 @@ function frame(c, f, kind) {
 /* ---------- 필기 ---------- */
 const STY = { plain: '무지', line: '줄', grid: '모눈', dot: '점' }, PAPER = [['#ffffff', '흰색'], ['#fffdf3', '아이보리'], ['#fff7cf', '연노랑'], ['#eaf6e6', '연두'], ['#e8f3fc', '하늘'], ['#f0f1f4', '연회색'], ['#23262d', '검정']];
 function note(c, f, pg) {
+  for (const p of f.pages) p.say = p.say || { t: '' }; /* 대본은 쪽마다 따로 묶어서, 필기를 되돌려도 그대로 남아요 */
   const V = frame(c, f, 'note'), { sc } = V, col = h('div', { className: 'ecol' }); sc.append(col);
   const body = p => p.t ? h('div', { className: 'sl' }, h('h3', {}, p.t), p.s ? h('p', { className: 'sb2' }, p.s) : null, h('ul', {}, (p.b || []).map(b => h('li', {}, b))), p.x ? p.x() : null) : h('div', { className: 'bg s-' + (p.st || 'grid') + (p.bg === '#23262d' ? ' dk' : ''), style: 'background-color:' + (p.bg || '#fff') });
   V.build = () => { col.textContent = ''; V.S = f.pages.map((p, i) => { const q = V.shell(body(p), p.r || .729); q.bg = p.bg; col.append(h('div', { className: 'pw' }, q.el, h('span', { className: 'pno' }, String(i + 1)))); return q; }); V.size(); V.S.forEach((_, i) => V.paint(i)); V.vis(); V.sideSoon(); };
   V.size = () => { const w = Math.max(200, Math.min(sc.clientWidth - 24, 900)) * f.ui.z; col.style.width = w + 'px'; V.label(Math.round(f.ui.z * 100) + '%'); };
   V.textRoots = i => [V.S[i].el.firstChild]; V.toc = () => f.pages.map((p, i) => ({ t: p.toc, i })).filter(x => x.t);
-  V.addPage = (i, end) => { const o = f.pages[i], n = { ink: [], r: o.r, st: o.t ? 'plain' : o.st, bg: o.bg }, a = f.pages.slice(); a.splice(i + 1, 0, n); V.change(a); if (end) V.goto(i + 1); V.toast(i + 2 + '쪽에 빈 쪽을 넣었어요.'); };
+  V.addPage = (i, end) => { const o = f.pages[i], n = { ink: [], say: { t: '' }, r: o.r, st: o.t ? 'plain' : o.st, bg: o.bg }, a = f.pages.slice(); a.splice(i + 1, 0, n); V.change(a); if (end) V.goto(i + 1); V.toast(i + 2 + '쪽에 빈 쪽을 넣었어요.'); };
   V.menu = () => [['이 노트에서 찾기', V.find], ['발표 모드', V.present], V.fingerItem()];
   V.mid.append(...V.toolButtons()); V.build(); V.start(pg); return { el: V.ev, stop: V.stop };
 }
@@ -512,7 +597,7 @@ function doc(c, f) {
   const selc = () => { const s = getSel(); if (!s) return; keepSel = s; state(); if (tab === 'ins' && hadCell !== !!cell()) { hadCell = !!cell(); drawPal(); } }; document.addEventListener('selectionchange', selc); V.off.push(() => { document.removeEventListener('selectionchange', selc); commit(); });
   const mode = btn('tl on', '필기 모드로 바꾸기', () => { V.endText(); V.drop(); V.popClose(); V.inkOn = !V.inkOn; paintMode(); }, ico('doc')), paintMode = () => { ed.contentEditable = String(!V.inkOn); V.ev.classList.toggle('inkon', V.inkOn); mode.replaceChildren(ico(V.inkOn ? 'ink' : 'doc')); mode.title = V.inkOn ? '문서 모드로 바꾸기' : '필기 모드로 바꾸기'; mode.setAttribute('aria-label', mode.title); V.mid.replaceChildren(...V.inkOn ? V.toolButtons() : [['char', '글자'], ['para', '문단'], ['ins', '삽입'], ['page', '쪽']].map(([k, n]) => { const b = h('button', { type: 'button', className: 'tl wt' + (tab === k ? ' on' : ''), 'aria-pressed': String(tab === k), onmousedown: e => e.preventDefault(), onclick: () => { tab = k; hadCell = !!cell(); paintMode(); } }, n); return b; }).concat([h('button', { type: 'button', className: 'tl wt', onclick: setBox }, '설정')])); V.pal.scrollLeft = 0; if (V.inkOn) V.drawPal(); else drawPal(); V.hist(); };
   V.left.append(mode); V.addPage = () => { const hr = h('hr', { className: 'pb', contentEditable: 'false' }), p = h('p', {}, h('br')); run(() => { ed.append(hr, p); }); V.goto(V.S.length - 1); if (!V.inkOn) { ed.focus({ preventScroll: true }); getSelection().collapse(p, 0); } V.toast('마지막에 빈 쪽을 넣었어요.'); };
-  V.menu = () => [['찾기·바꾸기', V.find], ['발표 모드', V.present], V.inkOn ? V.fingerItem() : null];
+  V.menu = () => [['찾기·바꾸기', V.find], V.inkOn ? V.fingerItem() : null];
   try { document.execCommand('defaultParagraphSeparator', false, 'p'); } catch (e) { /* 오래된 브라우저 */ }
   paintMode(); V.start(0); requestAnimationFrame(state); if (document.fonts) document.fonts.ready.then(() => { if (!V.dead) relay(); });
   return { el: V.ev, stop: V.stop };
